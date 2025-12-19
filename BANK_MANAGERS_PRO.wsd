@@ -1,0 +1,74 @@
+plantuml
+@startuml
+' Masquer les cercles par défaut pour un look plus épuré
+hide circle
+
+' Définition des classes principales
+
+class Banque {
+  - nom: String
+  - adresse: String
+  + gererActivites()
+}
+
+class Client {
+  - idClient: String
+  - nom: String
+  - adresse: String
+  - dateNaissance: Date
+  + creerCompte()
+  + fermerCompte()
+}
+
+class Compte {
+  - numCompte: String
+  - solde: double
+  - dateCreation: Date
+  + deposer(montant: double)
+  + retirer(montant: double)
+  + effectuerVirement(versCompte: Compte, montant: double)
+}
+
+class CompteCheques extends Compte {
+  - decouvertAutorise: double
+}
+
+class CompteEpargne extends Compte {
+  - tauxInteret: double
+  + calculerInterets()
+}
+
+class Transaction {
+  - idTransaction: String
+  - montant: double
+  - dateHeure: Date
+  - type: String
+  - description: String
+  + enregistrerDetails()
+}
+
+' Définition des relations
+
+' Une banque gère plusieurs clients et plusieurs comptes
+Banque "1" -- "*" Client : gère >
+Banque "1" -- "*" Compte : gère >
+
+' Un client peut avoir plusieurs comptes
+Client "1" -- "*" Compte : possède >
+
+' Un compte a plusieurs transactions
+Compte "1" -- "*" Transaction : a lieu sur >
+
+' Relations d'héritage (généralisation)
+Compte <|-- CompteCheques
+Compte <|-- CompteEpargne
+
+' Une transaction implique un ou deux comptes (débit/crédit)
+' Association réflexive pour les virements
+Compte "" -- "" Transaction
+
+' Une association nommée pour clarifier les rôles dans une transaction
+Compte "1" <-- "débit" Transaction : implique
+Compte "1" --> "crédit" Transaction : implique
+
+@enduml

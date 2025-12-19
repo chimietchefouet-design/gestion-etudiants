@@ -1,0 +1,11376 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: PlantUML v1.2024.3       
+%%Title: noTitle
+%%BoundingBox: 0 0 2423 836
+%%ColorUsage: Color
+%%Origin: 0 0
+%%EndComments
+
+gsave
+0 836 translate
+.01 -.01 scale
+/roundrect {
+newpath
+dup 3 index add 2 index 2 index add 2 index 180 270 arc
+2 index 5 index add 1 index sub 2 index 2 index add 2 index 270 0 arc
+2 index 5 index add 1 index sub 2 index 5 index add 2 index sub 2 index 0 90 arc
+dup 3 index add 2 index 5 index add 2 index sub 2 index 90 180 arc
+pop pop pop pop pop 
+} def
+/rquadto {
+3 index 3 index 4 2 roll rcurveto
+} def
+/P$2s {
+-557 0 rlineto
+0 -1000 rlineto
+557 0 rlineto
+0 110 rlineto
+-431 0 rlineto
+0 312 rlineto
+406 0 rlineto
+0 109 rlineto
+-406 0 rlineto
+0 356 rlineto
+431 0 rlineto
+0 110 rlineto
+closepath
+} def
+/P$3u {
+-87 0 -135 70 rquadto
+-48 68 -48 198 rquadto
+0 128 46 196 rquadto
+48 67 139 67 rquadto
+106 0 153 -56 rquadto
+48 -56 48 -182 rquadto
+0 -26 rlineto
+0 -143 -50 -204 rquadto
+-48 -62 -153 -62 rquadto
+} def
+/P$46 {
+25 0 51 -3 rquadto
+28 -4 45 -10 rquadto
+0 87 rlineto
+-18 9 -53 14 rquadto
+-32 6 -64 6 rquadto
+-54 0 -101 -18 rquadto
+-45 -18 -73 -65 rquadto
+-28 -46 -28 -131 rquadto
+0 -404 rlineto
+-100 0 rlineto
+0 -54 rlineto
+100 -45 rlineto
+45 -148 rlineto
+68 0 rlineto
+0 159 rlineto
+201 0 rlineto
+0 89 rlineto
+-201 0 rlineto
+0 403 rlineto
+0 62 29 93 rquadto
+31 29 79 29 rquadto
+closepath
+} def
+/P$s {
+67 0 121 -46 rquadto
+54 -46 87 -134 rquadto
+32 -89 32 -212 rquadto
+0 -42 -15 -81 rquadto
+-14 -40 -48 -65 rquadto
+-32 -26 -89 -26 rquadto
+-76 0 -134 53 rquadto
+-56 51 -87 139 rquadto
+-29 87 -29 192 rquadto
+0 87 42 135 rquadto
+42 46 120 46 rquadto
+} def
+/P$24 {
+196 0 285 78 rquadto
+89 76 89 215 rquadto
+0 82 -37 156 rquadto
+-35 71 -123 117 rquadto
+-87 43 -237 43 rquadto
+-114 0 rlineto
+0 389 rlineto
+-126 0 rlineto
+0 -1000 rlineto
+264 0 rlineto
+closepath
+} def
+/P$28 {
+75 0 134 28 rquadto
+59 28 101 84 rquadto
+6 0 rlineto
+17 -98 rlineto
+98 0 rlineto
+0 762 rlineto
+0 160 -82 242 rquadto
+-81 81 -253 81 rquadto
+-165 0 -270 -46 rquadto
+0 -114 rlineto
+110 59 276 59 rquadto
+96 0 151 -57 rquadto
+56 -56 56 -154 rquadto
+0 -28 rlineto
+0 -17 1 -48 rquadto
+1 -32 3 -45 rquadto
+-6 0 rlineto
+-75 114 -232 114 rquadto
+-145 0 -228 -101 rquadto
+-81 -103 -81 -285 rquadto
+0 -179 81 -284 rquadto
+82 -106 226 -106 rquadto
+closepath
+} def
+/P$1w {
+128 0 190 65 rquadto
+62 64 62 209 rquadto
+0 489 rlineto
+-121 0 rlineto
+0 -482 rlineto
+0 -178 -151 -178 rquadto
+-109 0 -156 64 rquadto
+-46 62 -46 182 rquadto
+0 414 rlineto
+-121 0 rlineto
+0 -482 rlineto
+0 -178 -154 -178 rquadto
+-112 0 -156 70 rquadto
+-43 70 -43 201 rquadto
+0 389 rlineto
+-123 0 rlineto
+0 -750 rlineto
+100 0 rlineto
+17 101 rlineto
+7 0 rlineto
+34 -57 93 -85 rquadto
+59 -29 126 -29 rquadto
+176 0 229 125 rquadto
+7 0 rlineto
+37 -64 101 -93 rquadto
+65 -31 139 -31 rquadto
+} def
+/P$3q {
+0 51 -6 98 rquadto
+7 0 rlineto
+32 -53 90 -79 rquadto
+57 -28 126 -28 rquadto
+126 0 190 60 rquadto
+64 59 64 193 rquadto
+0 453 rlineto
+-114 0 rlineto
+0 -445 rlineto
+0 -168 -154 -168 rquadto
+-117 0 -160 65 rquadto
+-43 65 -43 189 rquadto
+0 359 rlineto
+-114 0 rlineto
+0 -987 rlineto
+114 0 rlineto
+0 289 rlineto
+} def
+/P$2h {
+-125 0 rlineto
+0 -889 rlineto
+-312 0 rlineto
+0 -110 rlineto
+748 0 rlineto
+0 110 rlineto
+-310 0 rlineto
+0 889 rlineto
+} def
+/P$40 {
+218 -260 rlineto
+81 46 rlineto
+-181 221 rlineto
+181 223 rlineto
+-81 46 rlineto
+-218 -260 rlineto
+0 -17 rlineto
+closepath
+} def
+/P$1j {
+118 0 167 -65 rquadto
+48 -65 48 -196 rquadto
+0 -21 rlineto
+0 -140 -46 -215 rquadto
+-45 -75 -170 -75 rquadto
+-100 0 -150 79 rquadto
+-48 78 -48 212 rquadto
+0 134 48 209 rquadto
+50 73 151 73 rquadto
+} def
+/P$p {
+56 0 101 -35 rquadto
+46 -35 79 -95 rquadto
+32 -60 50 -135 rquadto
+17 -76 17 -154 rquadto
+0 -151 -118 -151 rquadto
+-45 0 -93 34 rquadto
+-48 34 -89 93 rquadto
+-40 57 -65 134 rquadto
+-25 75 -25 159 rquadto
+0 67 34 109 rquadto
+35 42 109 42 rquadto
+} def
+/P$1b {
+0 185 -95 289 rquadto
+-93 101 -254 101 rquadto
+-100 0 -178 -45 rquadto
+-76 -45 -121 -132 rquadto
+-45 -87 -45 -212 rquadto
+0 -185 93 -285 rquadto
+93 -101 254 -101 rquadto
+103 0 179 45 rquadto
+78 45 121 131 rquadto
+45 85 45 210 rquadto
+closepath
+} def
+/P$3e {
+-81 0 -129 53 rquadto
+-46 51 -56 145 rquadto
+354 0 rlineto
+-1 -89 -42 -143 rquadto
+-39 -54 -126 -54 rquadto
+} def
+/P$1v {
+-328 -876 rlineto
+-6 0 rlineto
+4 43 6 117 rquadto
+3 73 3 153 rquadto
+0 606 rlineto
+-115 0 rlineto
+0 -1000 rlineto
+185 0 rlineto
+307 818 rlineto
+6 0 rlineto
+312 -818 rlineto
+185 0 rlineto
+0 1000 rlineto
+-125 0 rlineto
+0 -614 rlineto
+0 -73 3 -143 rquadto
+3 -71 6 -117 rquadto
+-4 0 rlineto
+-334 875 rlineto
+-103 0 rlineto
+} def
+/P$2n {
+-75 0 -121 -37 rquadto
+-46 -39 -70 -90 rquadto
+-6 0 rlineto
+-46 114 rlineto
+-92 0 rlineto
+225 -1064 rlineto
+123 0 rlineto
+-53 251 rlineto
+-9 48 -21 93 rquadto
+-10 45 -20 76 rquadto
+-7 29 -9 31 rquadto
+6 0 rlineto
+50 -60 109 -106 rquadto
+59 -45 137 -45 rquadto
+92 0 148 64 rquadto
+57 64 57 190 rquadto
+0 101 -25 195 rquadto
+-25 93 -73 167 rquadto
+-46 73 -114 117 rquadto
+-67 42 -153 42 rquadto
+closepath
+} def
+/P$3h {
+-240 -340 rlineto
+131 0 rlineto
+178 262 rlineto
+178 -262 rlineto
+129 0 rlineto
+-240 340 rlineto
+253 356 rlineto
+-129 0 rlineto
+-190 -278 rlineto
+-192 278 rlineto
+-128 0 rlineto
+251 -356 rlineto
+} def
+/P$2o {
+56 0 101 -35 rquadto
+46 -35 79 -95 rquadto
+32 -60 50 -135 rquadto
+17 -76 17 -154 rquadto
+0 -151 -118 -151 rquadto
+-45 0 -93 34 rquadto
+-48 34 -89 93 rquadto
+-40 59 -65 135 rquadto
+-25 75 -25 157 rquadto
+0 67 34 109 rquadto
+35 42 109 42 rquadto
+} def
+/P$2t {
+187 0 282 56 rquadto
+96 54 96 192 rquadto
+0 87 -50 146 rquadto
+-48 57 -140 73 rquadto
+0 7 rlineto
+62 9 112 35 rquadto
+51 26 81 76 rquadto
+29 48 29 126 rquadto
+0 135 -93 210 rquadto
+-92 73 -253 73 rquadto
+-351 0 rlineto
+0 -1000 rlineto
+285 0 rlineto
+closepath
+} def
+/P$1n {
+0 109 -81 165 rquadto
+-81 56 -218 56 rquadto
+-78 0 -135 -12 rquadto
+-56 -12 -98 -35 rquadto
+0 -110 rlineto
+43 21 107 40 rquadto
+64 18 129 18 rquadto
+93 0 135 -29 rquadto
+42 -29 42 -79 rquadto
+0 -28 -15 -50 rquadto
+-15 -23 -56 -45 rquadto
+-39 -23 -114 -51 rquadto
+-71 -28 -123 -54 rquadto
+-51 -28 -79 -67 rquadto
+-28 -40 -28 -101 rquadto
+0 -95 76 -146 rquadto
+78 -51 204 -51 rquadto
+68 0 128 14 rquadto
+59 12 110 35 rquadto
+-42 98 rlineto
+-46 -20 -100 -34 rquadto
+-51 -14 -106 -14 rquadto
+-75 0 -115 25 rquadto
+-39 25 -39 67 rquadto
+0 29 17 51 rquadto
+18 21 60 42 rquadto
+43 20 115 48 rquadto
+70 26 120 54 rquadto
+51 28 78 68 rquadto
+26 39 26 98 rquadto
+closepath
+} def
+/P$1p {
+-284 -750 rlineto
+131 0 rlineto
+159 442 rlineto
+12 31 25 68 rquadto
+12 37 21 71 rquadto
+9 34 14 57 rquadto
+4 0 rlineto
+6 -23 17 -57 rquadto
+10 -35 23 -73 rquadto
+14 -37 23 -67 rquadto
+159 -442 rlineto
+131 0 rlineto
+-285 750 rlineto
+-140 0 rlineto
+} def
+/P$4b {
+121 0 rlineto
+151 396 rlineto
+18 51 34 100 rquadto
+15 46 23 89 rquadto
+4 0 rlineto
+7 -32 25 -84 rquadto
+17 -53 35 -106 rquadto
+140 -395 rlineto
+123 0 rlineto
+-300 793 rlineto
+-35 98 -93 156 rquadto
+-57 59 -159 59 rquadto
+-31 0 -54 -3 rquadto
+-23 -3 -40 -7 rquadto
+0 -90 rlineto
+14 1 34 4 rquadto
+20 3 42 3 rquadto
+60 0 96 -34 rquadto
+37 -32 57 -89 rquadto
+37 -92 rlineto
+-281 -700 rlineto
+} def
+/P$1e {
+-187 0 rlineto
+0 654 rlineto
+-123 0 rlineto
+0 -654 rlineto
+-132 0 rlineto
+0 -57 rlineto
+132 -42 rlineto
+0 -43 rlineto
+0 -145 64 -207 rquadto
+64 -64 179 -64 rquadto
+43 0 81 7 rquadto
+37 6 64 17 rquadto
+-32 96 rlineto
+-21 -7 -51 -14 rquadto
+-29 -7 -60 -7 rquadto
+-60 0 -90 42 rquadto
+-29 40 -29 128 rquadto
+0 50 rlineto
+187 0 rlineto
+0 95 rlineto
+} def
+/P$47 {
+171 0 254 65 rquadto
+82 65 82 198 rquadto
+0 73 -28 123 rquadto
+-26 50 -68 79 rquadto
+-42 28 -89 45 rquadto
+254 415 rlineto
+-135 0 rlineto
+-225 -382 rlineto
+-184 0 rlineto
+0 382 rlineto
+-117 0 rlineto
+0 -928 rlineto
+256 0 rlineto
+closepath
+} def
+/P$3x {
+128 0 206 90 rquadto
+79 89 79 268 rquadto
+0 178 -79 270 rquadto
+-78 92 -207 92 rquadto
+-81 0 -134 -29 rquadto
+-51 -31 -81 -71 rquadto
+-7 0 rlineto
+3 23 4 57 rquadto
+3 32 3 57 rquadto
+0 285 rlineto
+-114 0 rlineto
+0 -1009 rlineto
+93 0 rlineto
+15 95 rlineto
+4 0 rlineto
+31 -45 81 -76 rquadto
+51 -31 135 -31 rquadto
+closepath
+} def
+/P$3g {
+-26 335 rlineto
+-70 0 rlineto
+-26 -335 rlineto
+123 0 rlineto
+} def
+/P$12 {
+345 0 rlineto
+0 490 rlineto
+-81 26 -164 39 rquadto
+-82 12 -187 12 rquadto
+-154 0 -262 -62 rquadto
+-106 -62 -160 -178 rquadto
+-54 -115 -54 -273 rquadto
+0 -156 60 -270 rquadto
+62 -115 176 -179 rquadto
+115 -64 279 -64 rquadto
+84 0 159 15 rquadto
+75 15 139 43 rquadto
+-46 109 rlineto
+-53 -23 -120 -40 rquadto
+-67 -17 -137 -17 rquadto
+-179 0 -279 107 rquadto
+-100 107 -100 295 rquadto
+0 118 37 210 rquadto
+39 92 121 143 rquadto
+82 50 217 50 rquadto
+65 0 110 -6 rquadto
+46 -7 84 -17 rquadto
+0 -296 rlineto
+-218 0 rlineto
+0 -112 rlineto
+} def
+/P$j {
+-81 0 -114 51 rquadto
+-32 50 -35 153 rquadto
+0 23 rlineto
+0 109 32 170 rquadto
+34 59 120 59 rquadto
+64 0 101 -59 rquadto
+39 -60 39 -171 rquadto
+0 -112 -39 -168 rquadto
+-39 -57 -104 -57 rquadto
+} def
+/P$10 {
+-60 -60 rlineto
+201 -221 rlineto
+-114 -265 rlineto
+84 -35 rlineto
+157 304 rlineto
+0 20 rlineto
+-268 259 rlineto
+closepath
+} def
+/P$33 {
+-6 -21 -17 -56 rquadto
+-9 -34 -20 -68 rquadto
+-10 -35 -17 -60 rquadto
+-6 25 -17 64 rquadto
+-10 39 -21 73 rquadto
+-9 34 -14 48 rquadto
+-67 215 rlineto
+242 0 rlineto
+-67 -215 rlineto
+} def
+/P$r {
+-129 0 -204 -76 rquadto
+-75 -78 -75 -210 rquadto
+0 -87 23 -171 rquadto
+23 -85 70 -156 rquadto
+48 -70 118 -112 rquadto
+70 -43 162 -43 rquadto
+131 0 204 78 rquadto
+75 78 75 212 rquadto
+0 85 -23 171 rquadto
+-23 84 -70 154 rquadto
+-46 70 -117 112 rquadto
+-70 42 -164 42 rquadto
+closepath
+} def
+/P$u {
+159 -750 rlineto
+123 0 rlineto
+-159 750 rlineto
+-123 0 rlineto
+} def
+/P$1o {
+0 132 -96 207 rquadto
+-96 73 -260 73 rquadto
+-82 0 -154 -12 rquadto
+-71 -12 -118 -35 rquadto
+0 -120 rlineto
+50 23 125 42 rquadto
+75 17 154 17 rquadto
+112 0 168 -42 rquadto
+56 -43 56 -118 rquadto
+0 -48 -21 -81 rquadto
+-20 -34 -71 -62 rquadto
+-50 -29 -140 -62 rquadto
+-128 -45 -193 -112 rquadto
+-64 -67 -64 -184 rquadto
+0 -79 40 -135 rquadto
+40 -56 112 -87 rquadto
+71 -31 165 -31 rquadto
+82 0 151 15 rquadto
+68 15 125 40 rquadto
+-40 107 rlineto
+-51 -21 -112 -37 rquadto
+-60 -15 -126 -15 rquadto
+-93 0 -142 40 rquadto
+-46 39 -46 104 rquadto
+0 51 20 85 rquadto
+21 32 68 59 rquadto
+48 26 129 56 rquadto
+89 32 148 70 rquadto
+60 35 92 89 rquadto
+32 51 32 129 rquadto
+} def
+/P$1h {
+0 750 rlineto
+-123 0 rlineto
+0 -750 rlineto
+123 0 rlineto
+} def
+/P$2v {
+0 362 rlineto
+201 0 rlineto
+132 0 184 -51 rquadto
+51 -51 51 -135 rquadto
+0 -78 -54 -126 rquadto
+-53 -48 -192 -48 rquadto
+-190 0 rlineto
+} def
+/P$3t {
+68 0 123 26 rquadto
+56 25 95 78 rquadto
+6 0 rlineto
+15 -92 rlineto
+90 0 rlineto
+0 707 rlineto
+0 150 -76 225 rquadto
+-75 76 -235 76 rquadto
+-153 0 -250 -45 rquadto
+0 -104 rlineto
+101 54 256 54 rquadto
+90 0 142 -53 rquadto
+51 -51 51 -143 rquadto
+0 -26 rlineto
+0 -15 0 -45 rquadto
+1 -29 3 -40 rquadto
+-4 0 rlineto
+-70 104 -215 104 rquadto
+-135 0 -212 -93 rquadto
+-75 -95 -75 -265 rquadto
+0 -167 75 -264 rquadto
+76 -98 210 -98 rquadto
+closepath
+} def
+/P$1s {
+0 -40 20 -59 rquadto
+21 -18 51 -18 rquadto
+28 0 50 18 rquadto
+21 18 21 59 rquadto
+0 39 -21 59 rquadto
+-21 18 -50 18 rquadto
+-29 0 -51 -18 rquadto
+-20 -20 -20 -59 rquadto
+closepath
+} def
+/P$42 {
+-220 260 rlineto
+-81 -46 rlineto
+182 -223 rlineto
+-182 -221 rlineto
+81 -46 rlineto
+220 260 rlineto
+0 17 rlineto
+closepath
+} def
+/P$2a {
+187 0 275 71 rquadto
+89 70 89 212 rquadto
+0 79 -29 132 rquadto
+-28 53 -73 85 rquadto
+-45 31 -96 48 rquadto
+275 448 rlineto
+-146 0 rlineto
+-242 -412 rlineto
+-198 0 rlineto
+0 412 rlineto
+-126 0 rlineto
+0 -1000 rlineto
+275 0 rlineto
+closepath
+} def
+/P$22 {
+-139 6 -193 45 rquadto
+-53 39 -53 109 rquadto
+0 64 37 93 rquadto
+39 28 100 28 rquadto
+93 0 156 -51 rquadto
+64 -53 64 -162 rquadto
+0 -67 rlineto
+-110 4 rlineto
+} def
+/P$3k {
+0 101 -75 153 rquadto
+-75 51 -203 51 rquadto
+-73 0 -126 -12 rquadto
+-51 -10 -92 -31 rquadto
+0 -104 rlineto
+42 21 101 39 rquadto
+59 17 120 17 rquadto
+85 0 125 -28 rquadto
+39 -28 39 -73 rquadto
+0 -26 -14 -46 rquadto
+-14 -21 -51 -42 rquadto
+-35 -20 -104 -46 rquadto
+-68 -26 -117 -51 rquadto
+-46 -26 -73 -62 rquadto
+-26 -37 -26 -93 rquadto
+0 -89 71 -135 rquadto
+73 -48 190 -48 rquadto
+62 0 117 12 rquadto
+56 12 104 34 rquadto
+-39 90 rlineto
+-43 -18 -92 -31 rquadto
+-48 -12 -98 -12 rquadto
+-70 0 -107 23 rquadto
+-37 21 -37 60 rquadto
+0 28 17 48 rquadto
+17 20 56 39 rquadto
+40 18 106 45 rquadto
+67 23 112 50 rquadto
+46 26 71 64 rquadto
+25 35 25 92 rquadto
+} def
+/P$1i {
+-139 0 -223 -96 rquadto
+-84 -98 -84 -290 rquadto
+0 -193 84 -292 rquadto
+85 -98 225 -98 rquadto
+87 0 142 32 rquadto
+56 31 90 78 rquadto
+7 0 rlineto
+0 -18 -4 -54 rquadto
+-3 -35 -3 -56 rquadto
+0 -300 rlineto
+123 0 rlineto
+0 1064 rlineto
+-100 0 rlineto
+-17 -101 rlineto
+-6 0 rlineto
+-32 48 -89 82 rquadto
+-56 32 -145 32 rquadto
+closepath
+} def
+/P$7 {
+131 0 196 67 rquadto
+67 65 67 212 rquadto
+0 498 rlineto
+-209 0 rlineto
+0 -446 rlineto
+0 -165 -114 -165 rquadto
+-82 0 -118 59 rquadto
+-34 59 -34 168 rquadto
+0 384 rlineto
+-207 0 rlineto
+0 -446 rlineto
+0 -165 -115 -165 rquadto
+-85 0 -120 65 rquadto
+-32 65 -32 187 rquadto
+0 359 rlineto
+-207 0 rlineto
+0 -764 rlineto
+159 0 rlineto
+28 98 rlineto
+10 0 rlineto
+35 -59 95 -85 rquadto
+60 -26 128 -26 rquadto
+82 0 142 28 rquadto
+59 26 89 84 rquadto
+18 0 rlineto
+34 -59 96 -85 rquadto
+62 -26 128 -26 rquadto
+} def
+/P$1r {
+-3 -10 -14 -40 rquadto
+-9 -29 -18 -60 rquadto
+-7 -31 -14 -48 rquadto
+-9 43 -21 85 rquadto
+-12 40 -21 64 rquadto
+-112 301 rlineto
+315 0 rlineto
+-112 -301 rlineto
+closepath
+} def
+/P$4 {
+159 0 251 90 rquadto
+92 89 92 256 rquadto
+0 101 rlineto
+-492 0 rlineto
+1 87 51 139 rquadto
+50 50 137 50 rquadto
+75 0 134 -14 rquadto
+60 -15 125 -46 rquadto
+0 160 rlineto
+-56 28 -118 40 rquadto
+-60 14 -150 14 rquadto
+-114 0 -203 -42 rquadto
+-87 -43 -139 -129 rquadto
+-50 -87 -50 -218 rquadto
+0 -134 45 -223 rquadto
+46 -89 126 -132 rquadto
+81 -45 189 -45 rquadto
+closepath
+} def
+/P$9 {
+-128 0 -209 -100 rquadto
+-79 -100 -79 -295 rquadto
+0 -195 81 -295 rquadto
+81 -101 212 -101 rquadto
+82 0 135 32 rquadto
+53 31 84 79 rquadto
+7 0 rlineto
+-4 -23 -10 -65 rquadto
+-4 -42 -4 -87 rquadto
+0 -245 rlineto
+207 0 rlineto
+0 1064 rlineto
+-159 0 rlineto
+-40 -100 rlineto
+-7 0 rlineto
+-31 48 -82 81 rquadto
+-51 32 -134 32 rquadto
+closepath
+} def
+/P$h {
+-454 0 rlineto
+0 -120 rlineto
+121 -56 rlineto
+0 -646 rlineto
+-121 -56 rlineto
+0 -120 rlineto
+454 0 rlineto
+0 120 rlineto
+-121 56 rlineto
+0 646 rlineto
+121 56 rlineto
+0 120 rlineto
+} def
+/P$1q {
+-120 -309 rlineto
+-395 0 rlineto
+-118 309 rlineto
+-128 0 rlineto
+390 -1003 rlineto
+114 0 rlineto
+389 1003 rlineto
+-131 0 rlineto
+closepath
+} def
+/P$3s {
+-92 0 -165 -37 rquadto
+-71 -37 -112 -115 rquadto
+-40 -79 -40 -203 rquadto
+0 -129 42 -209 rquadto
+43 -81 117 -118 rquadto
+73 -37 167 -37 rquadto
+53 0 101 10 rquadto
+50 10 81 26 rquadto
+-35 95 rlineto
+-31 -12 -73 -21 rquadto
+-40 -10 -76 -10 rquadto
+-206 0 -206 264 rquadto
+0 125 50 192 rquadto
+51 67 150 67 rquadto
+56 0 100 -10 rquadto
+43 -12 79 -29 rquadto
+0 101 rlineto
+-34 18 -76 28 rquadto
+-42 9 -101 9 rquadto
+} def
+/P$1l {
+-118 0 -165 68 rquadto
+-45 68 -45 212 rquadto
+0 6 rlineto
+0 137 45 212 rquadto
+45 73 168 73 rquadto
+101 0 150 -73 rquadto
+50 -75 50 -215 rquadto
+0 -284 -203 -284 rquadto
+} def
+/P$b {
+396 0 rlineto
+0 517 rlineto
+-78 26 -164 42 rquadto
+-84 15 -192 15 rquadto
+-223 0 -343 -131 rquadto
+-120 -131 -120 -384 rquadto
+0 -156 60 -270 rquadto
+60 -115 176 -178 rquadto
+117 -64 284 -64 rquadto
+79 0 156 17 rquadto
+78 17 140 45 rquadto
+-70 168 rlineto
+-45 -23 -104 -39 rquadto
+-59 -15 -123 -15 rquadto
+-92 0 -160 42 rquadto
+-67 42 -104 118 rquadto
+-35 76 -35 179 rquadto
+0 98 26 173 rquadto
+26 75 82 118 rquadto
+57 42 150 42 rquadto
+45 0 76 -3 rquadto
+31 -4 57 -10 rquadto
+0 -207 rlineto
+-189 0 rlineto
+0 -176 rlineto
+} def
+/P$f {
+0 114 35 171 rquadto
+37 57 121 57 rquadto
+82 0 118 -57 rquadto
+37 -57 37 -171 rquadto
+0 -112 -37 -168 rquadto
+-35 -57 -120 -57 rquadto
+-82 0 -120 57 rquadto
+-35 56 -35 168 rquadto
+} def
+/P$1m {
+134 0 203 65 rquadto
+68 64 68 209 rquadto
+0 489 rlineto
+-121 0 rlineto
+0 -479 rlineto
+0 -181 -167 -181 rquadto
+-125 0 -173 70 rquadto
+-46 70 -46 201 rquadto
+0 389 rlineto
+-123 0 rlineto
+0 -750 rlineto
+100 0 rlineto
+17 101 rlineto
+7 0 rlineto
+35 -57 100 -85 rquadto
+65 -29 135 -29 rquadto
+} def
+/P$2x {
+0 253 -137 381 rquadto
+-137 128 -384 128 rquadto
+-278 0 rlineto
+0 -1000 rlineto
+307 0 rlineto
+151 0 260 56 rquadto
+110 56 170 165 rquadto
+60 107 60 268 rquadto
+closepath
+} def
+/P$3o {
+-17 68 -50 150 rquadto
+-31 82 -62 153 rquadto
+-84 0 rlineto
+18 -73 37 -162 rquadto
+18 -87 28 -156 rquadto
+121 0 rlineto
+9 15 rlineto
+} def
+/P$g {
+121 0 195 67 rquadto
+75 65 75 212 rquadto
+0 498 rlineto
+-207 0 rlineto
+0 -446 rlineto
+0 -82 -29 -123 rquadto
+-29 -42 -93 -42 rquadto
+-95 0 -131 65 rquadto
+-34 65 -34 187 rquadto
+0 359 rlineto
+-207 0 rlineto
+0 -764 rlineto
+159 0 rlineto
+28 98 rlineto
+10 0 rlineto
+35 -59 100 -85 rquadto
+64 -26 135 -26 rquadto
+} def
+/P$4a {
+-110 0 -154 64 rquadto
+-42 64 -42 198 rquadto
+0 4 rlineto
+0 128 42 196 rquadto
+42 68 156 68 rquadto
+93 0 139 -68 rquadto
+46 -70 46 -200 rquadto
+0 -264 -187 -264 rquadto
+} def
+/P$31 {
+-196 0 rlineto
+0 -764 rlineto
+-251 0 rlineto
+0 -164 rlineto
+700 0 rlineto
+0 164 rlineto
+-251 0 rlineto
+0 764 rlineto
+} def
+/P$2m {
+-17 25 -53 65 rquadto
+-34 39 -75 79 rquadto
+-39 39 -71 64 rquadto
+-81 0 rlineto
+0 -17 rlineto
+20 -26 45 -62 rquadto
+25 -35 48 -75 rquadto
+23 -39 39 -68 rquadto
+148 0 rlineto
+0 14 rlineto
+closepath
+} def
+/P$2k {
+0 56 -6 104 rquadto
+7 0 rlineto
+35 -57 98 -85 rquadto
+62 -29 135 -29 rquadto
+135 0 204 65 rquadto
+68 64 68 207 rquadto
+0 489 rlineto
+-121 0 rlineto
+0 -479 rlineto
+0 -181 -167 -181 rquadto
+-126 0 -173 71 rquadto
+-46 70 -46 201 rquadto
+0 387 rlineto
+-123 0 rlineto
+0 -1064 rlineto
+123 0 rlineto
+0 312 rlineto
+} def
+/P$3c {
+110 0 156 -60 rquadto
+45 -60 45 -182 rquadto
+0 -20 rlineto
+0 -131 -43 -200 rquadto
+-42 -70 -157 -70 rquadto
+-92 0 -139 73 rquadto
+-46 73 -46 198 rquadto
+0 123 46 193 rquadto
+46 68 139 68 rquadto
+} def
+/P$z {
+51 0 101 -37 rquadto
+50 -39 90 -103 rquadto
+40 -64 60 -143 rquadto
+10 -40 14 -75 rquadto
+4 -34 4 -64 rquadto
+0 -65 -37 -107 rquadto
+-35 -42 -96 -42 rquadto
+-54 0 -101 34 rquadto
+-45 34 -81 93 rquadto
+-34 59 -53 135 rquadto
+-18 75 -18 157 rquadto
+0 75 29 114 rquadto
+31 37 87 37 rquadto
+} def
+/P$3j {
+0 696 rlineto
+-114 0 rlineto
+0 -696 rlineto
+114 0 rlineto
+} def
+/P$3y {
+-107 0 -151 60 rquadto
+-42 59 -45 181 rquadto
+0 21 rlineto
+0 129 42 200 rquadto
+42 68 156 68 rquadto
+64 0 104 -34 rquadto
+40 -35 60 -96 rquadto
+20 -60 20 -139 rquadto
+0 -118 -46 -190 rquadto
+-45 -71 -140 -71 rquadto
+} def
+/P$2d {
+-89 0 -146 -64 rquadto
+-56 -64 -56 -192 rquadto
+0 -103 25 -195 rquadto
+25 -93 73 -167 rquadto
+48 -75 115 -115 rquadto
+68 -42 154 -42 rquadto
+75 0 120 39 rquadto
+45 37 68 89 rquadto
+6 0 rlineto
+7 -46 14 -90 rquadto
+6 -43 17 -93 rquadto
+51 -245 rlineto
+121 0 rlineto
+-225 1064 rlineto
+-101 0 rlineto
+15 -139 rlineto
+-6 0 rlineto
+-50 64 -110 109 rquadto
+-59 43 -137 43 rquadto
+closepath
+} def
+/P$8 {
+-59 0 -100 39 rquadto
+-39 39 -46 121 rquadto
+293 0 rlineto
+-1 -70 -37 -115 rquadto
+-34 -45 -109 -45 rquadto
+} def
+/P$23 {
+26 0 56 -4 rquadto
+29 -4 48 -9 rquadto
+0 93 rlineto
+-20 9 -56 15 rquadto
+-35 6 -70 6 rquadto
+-59 0 -109 -20 rquadto
+-48 -20 -79 -70 rquadto
+-31 -51 -31 -142 rquadto
+0 -435 rlineto
+-106 0 rlineto
+0 -59 rlineto
+107 -48 rlineto
+50 -159 rlineto
+71 0 rlineto
+0 171 rlineto
+217 0 rlineto
+0 95 rlineto
+-217 0 rlineto
+0 432 rlineto
+0 68 32 101 rquadto
+32 32 85 32 rquadto
+closepath
+} def
+/P$2c {
+-123 0 rlineto
+0 -1064 rlineto
+123 0 rlineto
+0 1064 rlineto
+closepath
+} def
+/P$c {
+46 0 79 21 rquadto
+34 21 34 79 rquadto
+0 57 -34 81 rquadto
+-32 21 -79 21 rquadto
+-46 0 -79 -21 rquadto
+-32 -23 -32 -81 rquadto
+0 -57 32 -79 rquadto
+32 -21 79 -21 rquadto
+closepath
+} def
+/P$30 {
+0 -1000 rlineto
+126 0 rlineto
+0 887 rlineto
+435 0 rlineto
+0 112 rlineto
+-562 0 rlineto
+} def
+/P$17 {
+-89 0 -140 57 rquadto
+-50 56 -59 156 rquadto
+381 0 rlineto
+-1 -95 -45 -154 rquadto
+-42 -59 -135 -59 rquadto
+} def
+/P$3b {
+-129 0 -207 -89 rquadto
+-78 -90 -78 -270 rquadto
+0 -179 78 -270 rquadto
+78 -92 209 -92 rquadto
+79 0 131 29 rquadto
+51 29 84 71 rquadto
+7 0 rlineto
+-1 -15 -4 -48 rquadto
+-3 -34 -3 -53 rquadto
+0 -278 rlineto
+114 0 rlineto
+0 987 rlineto
+-92 0 rlineto
+-17 -93 rlineto
+-4 0 rlineto
+-31 43 -84 75 rquadto
+-51 31 -132 31 rquadto
+closepath
+} def
+/P$3p {
+-148 0 -234 100 rquadto
+-85 100 -85 275 rquadto
+0 173 79 275 rquadto
+79 100 239 100 rquadto
+62 0 115 -10 rquadto
+54 -10 107 -26 rquadto
+0 101 rlineto
+-53 20 -107 28 rquadto
+-54 9 -131 9 rquadto
+-142 0 -237 -57 rquadto
+-95 -59 -142 -167 rquadto
+-46 -107 -46 -253 rquadto
+0 -140 50 -246 rquadto
+51 -107 151 -167 rquadto
+101 -60 243 -60 rquadto
+146 0 256 54 rquadto
+-46 98 rlineto
+-42 -20 -95 -35 rquadto
+-53 -15 -115 -15 rquadto
+} def
+/P$t {
+-29 0 -48 -17 rquadto
+-18 -17 -18 -48 rquadto
+0 -35 21 -62 rquadto
+21 -26 60 -26 rquadto
+64 0 64 62 rquadto
+0 43 -25 68 rquadto
+-25 23 -54 23 rquadto
+closepath
+} def
+/P$15 {
+-17 25 -53 65 rquadto
+-34 39 -75 79 rquadto
+-39 39 -71 64 rquadto
+-81 0 rlineto
+0 -17 rlineto
+20 -26 45 -62 rquadto
+25 -35 48 -75 rquadto
+23 -39 39 -68 rquadto
+148 0 rlineto
+0 14 rlineto
+} def
+/P$2w {
+-557 0 rlineto
+0 -1000 rlineto
+557 0 rlineto
+0 110 rlineto
+-431 0 rlineto
+0 312 rlineto
+406 0 rlineto
+0 109 rlineto
+-406 0 rlineto
+0 356 rlineto
+431 0 rlineto
+0 110 rlineto
+} def
+/P$5 {
+-59 0 -100 39 rquadto
+-39 39 -46 121 rquadto
+293 0 rlineto
+-1 -70 -37 -115 rquadto
+-34 -45 -109 -45 rquadto
+closepath
+} def
+/P$1a {
+-114 0 -160 65 rquadto
+-46 64 -50 195 rquadto
+0 23 rlineto
+0 139 45 214 rquadto
+45 75 168 75 rquadto
+68 0 112 -37 rquadto
+43 -39 65 -103 rquadto
+21 -65 21 -150 rquadto
+0 -128 -50 -204 rquadto
+-48 -78 -153 -78 rquadto
+} def
+/P$e {
+0 190 -100 295 rquadto
+-100 103 -271 103 rquadto
+-106 0 -190 -45 rquadto
+-82 -46 -131 -135 rquadto
+-46 -89 -46 -217 rquadto
+0 -189 100 -290 rquadto
+100 -103 273 -103 rquadto
+107 0 189 46 rquadto
+82 45 129 132 rquadto
+48 87 48 214 rquadto
+closepath
+} def
+/P$2y {
+0 -201 -98 -293 rquadto
+-98 -93 -279 -93 rquadto
+-162 0 rlineto
+0 784 rlineto
+134 0 rlineto
+406 0 406 -396 rquadto
+} def
+/P$44 {
+-117 0 rlineto
+0 -928 rlineto
+518 0 rlineto
+0 103 rlineto
+-401 0 rlineto
+0 328 rlineto
+376 0 rlineto
+0 103 rlineto
+-376 0 rlineto
+0 393 rlineto
+} def
+/P$2b {
+-142 0 rlineto
+0 371 rlineto
+148 0 rlineto
+121 0 178 -48 rquadto
+56 -48 56 -142 rquadto
+0 -98 -59 -139 rquadto
+-57 -42 -181 -42 rquadto
+} def
+/P$36 {
+0 -60 32 -84 rquadto
+32 -23 79 -23 rquadto
+45 0 78 23 rquadto
+32 23 32 84 rquadto
+0 56 -32 82 rquadto
+-32 25 -78 25 rquadto
+-46 0 -79 -25 rquadto
+-32 -26 -32 -82 rquadto
+closepath
+} def
+/P$1x {
+226 -1064 rlineto
+123 0 rlineto
+-226 1064 rlineto
+-123 0 rlineto
+} def
+/P$25 {
+-126 0 rlineto
+0 395 rlineto
+100 0 rlineto
+142 0 212 -45 rquadto
+70 -46 70 -157 rquadto
+0 -96 -62 -143 rquadto
+-60 -48 -193 -48 rquadto
+} def
+/P$3d {
+89 0 153 39 rquadto
+65 39 100 109 rquadto
+34 70 34 165 rquadto
+0 68 rlineto
+-478 0 rlineto
+3 118 60 181 rquadto
+57 60 162 60 rquadto
+65 0 117 -12 rquadto
+51 -12 106 -35 rquadto
+0 100 rlineto
+-53 23 -106 34 rquadto
+-51 10 -123 10 rquadto
+-98 0 -175 -39 rquadto
+-75 -40 -117 -120 rquadto
+-42 -81 -42 -196 rquadto
+0 -114 37 -195 rquadto
+39 -82 107 -126 rquadto
+70 -43 162 -43 rquadto
+closepath
+} def
+/P$q {
+159 -750 rlineto
+101 0 rlineto
+-15 137 rlineto
+6 0 rlineto
+29 -39 60 -73 rquadto
+32 -34 73 -56 rquadto
+40 -21 93 -21 rquadto
+20 0 42 1 rquadto
+21 1 39 7 rquadto
+-26 110 rlineto
+-37 -9 -70 -9 rquadto
+-70 0 -125 46 rquadto
+-54 46 -92 118 rquadto
+-35 70 -50 143 rquadto
+-73 343 rlineto
+-123 0 rlineto
+} def
+/P$y {
+-89 0 -146 -64 rquadto
+-56 -65 -56 -192 rquadto
+0 -104 26 -198 rquadto
+28 -95 76 -167 rquadto
+50 -71 117 -114 rquadto
+67 -42 148 -42 rquadto
+73 0 118 39 rquadto
+46 39 70 90 rquadto
+6 0 rlineto
+45 -115 rlineto
+93 0 rlineto
+-159 750 rlineto
+-98 0 rlineto
+18 -139 rlineto
+-6 0 rlineto
+-46 62 -112 107 rquadto
+-64 45 -142 45 rquadto
+closepath
+} def
+/P$18 {
+-123 0 rlineto
+0 -1064 rlineto
+123 0 rlineto
+0 1064 rlineto
+} def
+/P$26 {
+131 0 rlineto
+162 426 rlineto
+20 56 37 107 rquadto
+17 50 25 96 rquadto
+6 0 rlineto
+7 -35 26 -92 rquadto
+18 -56 37 -114 rquadto
+153 -425 rlineto
+132 0 rlineto
+-323 853 rlineto
+-39 106 -101 168 rquadto
+-62 64 -171 64 rquadto
+-32 0 -57 -3 rquadto
+-25 -3 -43 -7 rquadto
+0 -98 rlineto
+15 3 35 6 rquadto
+21 3 46 3 rquadto
+64 0 103 -37 rquadto
+40 -35 62 -96 rquadto
+39 -98 rlineto
+-301 -753 rlineto
+} def
+/P$2z {
+-371 1000 rlineto
+-120 0 rlineto
+371 -1000 rlineto
+120 0 rlineto
+} def
+/P$0 {
+0 132 -96 212 rquadto
+-95 78 -271 78 rquadto
+-157 0 -282 -60 rquadto
+0 -196 rlineto
+71 31 148 57 rquadto
+76 25 151 25 rquadto
+78 0 110 -29 rquadto
+32 -31 32 -76 rquadto
+0 -37 -26 -64 rquadto
+-25 -26 -68 -50 rquadto
+-42 -23 -98 -50 rquadto
+-35 -17 -76 -39 rquadto
+-40 -23 -78 -57 rquadto
+-35 -34 -60 -82 rquadto
+-23 -50 -23 -118 rquadto
+0 -134 90 -209 rquadto
+92 -75 248 -75 rquadto
+78 0 148 18 rquadto
+71 18 148 51 rquadto
+-68 165 rlineto
+-68 -28 -123 -43 rquadto
+-54 -15 -110 -15 rquadto
+-60 0 -93 28 rquadto
+-31 28 -31 73 rquadto
+0 53 46 84 rquadto
+48 29 142 75 rquadto
+76 35 129 75 rquadto
+54 39 84 92 rquadto
+29 53 29 132 rquadto
+} def
+/P$3a {
+0 696 rlineto
+-92 0 rlineto
+-17 -92 rlineto
+-6 0 rlineto
+-32 54 -93 79 rquadto
+-59 25 -126 25 rquadto
+-126 0 -190 -59 rquadto
+-62 -60 -62 -193 rquadto
+0 -456 rlineto
+115 0 rlineto
+0 448 rlineto
+0 167 154 167 rquadto
+115 0 159 -65 rquadto
+45 -65 45 -187 rquadto
+0 -362 rlineto
+114 0 rlineto
+} def
+/P$3r {
+18 0 40 1 rquadto
+23 1 40 6 rquadto
+-14 104 rlineto
+-17 -3 -37 -6 rquadto
+-20 -3 -37 -3 rquadto
+-53 0 -100 29 rquadto
+-46 29 -75 82 rquadto
+-28 51 -28 121 rquadto
+0 371 rlineto
+-114 0 rlineto
+0 -696 rlineto
+93 0 rlineto
+12 128 rlineto
+4 0 rlineto
+34 -57 87 -98 rquadto
+53 -42 126 -42 rquadto
+} def
+/P$1u {
+134 0 203 65 rquadto
+68 64 68 209 rquadto
+0 489 rlineto
+-121 0 rlineto
+0 -479 rlineto
+0 -181 -167 -181 rquadto
+-125 0 -173 70 rquadto
+-46 70 -46 201 rquadto
+0 389 rlineto
+-123 0 rlineto
+0 -750 rlineto
+100 0 rlineto
+17 101 rlineto
+7 0 rlineto
+35 -57 100 -85 rquadto
+65 -29 135 -29 rquadto
+closepath
+} def
+/P$41 {
+220 -260 rlineto
+81 46 rlineto
+-181 221 rlineto
+181 223 rlineto
+-81 46 rlineto
+-220 -260 rlineto
+0 -17 rlineto
+} def
+/P$2q {
+0 -25 1 -57 rquadto
+1 -34 6 -59 rquadto
+-9 0 rlineto
+-31 48 -89 82 rquadto
+-56 32 -145 32 rquadto
+-135 0 -221 -96 rquadto
+-84 -98 -84 -290 rquadto
+0 -193 85 -292 rquadto
+85 -98 223 -98 rquadto
+89 0 143 34 rquadto
+56 32 90 81 rquadto
+6 0 rlineto
+17 -101 rlineto
+98 0 rlineto
+0 1085 rlineto
+-123 0 rlineto
+0 -320 rlineto
+closepath
+} def
+/P$43 {
+-220 260 rlineto
+-81 -46 rlineto
+182 -223 rlineto
+-182 -221 rlineto
+81 -46 rlineto
+220 260 rlineto
+0 17 rlineto
+} def
+/P$39 {
+25 0 51 -3 rquadto
+28 -4 45 -10 rquadto
+0 87 rlineto
+-18 9 -53 14 rquadto
+-32 6 -64 6 rquadto
+-54 0 -101 -18 rquadto
+-45 -18 -73 -65 rquadto
+-28 -46 -28 -131 rquadto
+0 -404 rlineto
+-100 0 rlineto
+0 -54 rlineto
+100 -45 rlineto
+45 -148 rlineto
+68 0 rlineto
+0 159 rlineto
+201 0 rlineto
+0 89 rlineto
+-201 0 rlineto
+0 403 rlineto
+0 62 29 93 rquadto
+31 29 79 29 rquadto
+} def
+/P$3 {
+34 0 67 -6 rquadto
+32 -7 64 -17 rquadto
+0 156 rlineto
+-32 14 -82 23 rquadto
+-50 10 -109 10 rquadto
+-67 0 -121 -21 rquadto
+-53 -23 -85 -78 rquadto
+-31 -54 -31 -153 rquadto
+0 -368 rlineto
+-98 0 rlineto
+0 -87 rlineto
+114 -70 rlineto
+60 -160 rlineto
+132 0 rlineto
+0 162 rlineto
+214 0 rlineto
+0 156 rlineto
+-214 0 rlineto
+0 368 rlineto
+0 43 25 65 rquadto
+25 20 65 20 rquadto
+} def
+/P$2e {
+45 0 92 -34 rquadto
+48 -34 89 -93 rquadto
+40 -59 65 -134 rquadto
+25 -75 25 -159 rquadto
+0 -67 -32 -109 rquadto
+-32 -42 -107 -42 rquadto
+-56 0 -101 35 rquadto
+-45 35 -79 96 rquadto
+-32 59 -51 135 rquadto
+-17 75 -17 153 rquadto
+0 151 118 151 rquadto
+} def
+/P$v {
+-129 0 -201 -76 rquadto
+-70 -76 -70 -206 rquadto
+0 -89 25 -176 rquadto
+26 -87 75 -159 rquadto
+50 -73 118 -115 rquadto
+70 -43 156 -43 rquadto
+106 0 159 46 rquadto
+54 45 54 128 rquadto
+0 71 -45 132 rquadto
+-45 59 -142 95 rquadto
+-96 35 -250 35 rquadto
+-23 0 rlineto
+-1 12 -3 26 rquadto
+0 14 0 25 rquadto
+0 85 42 135 rquadto
+42 50 126 50 rquadto
+53 0 100 -15 rquadto
+48 -15 104 -42 rquadto
+0 104 rlineto
+-53 23 -104 39 rquadto
+-50 15 -121 15 rquadto
+closepath
+} def
+/P$13 {
+95 0 164 42 rquadto
+70 42 107 118 rquadto
+37 75 37 178 rquadto
+0 73 rlineto
+-514 0 rlineto
+3 128 64 195 rquadto
+62 65 175 65 rquadto
+71 0 126 -12 rquadto
+56 -14 114 -39 rquadto
+0 107 rlineto
+-57 25 -114 35 rquadto
+-54 12 -132 12 rquadto
+-106 0 -187 -43 rquadto
+-81 -43 -128 -129 rquadto
+-45 -85 -45 -210 rquadto
+0 -121 40 -209 rquadto
+42 -89 117 -135 rquadto
+75 -48 175 -48 rquadto
+closepath
+} def
+/P$11 {
+-65 -51 rlineto
+193 -245 rlineto
+-106 -242 rlineto
+84 -35 rlineto
+146 276 rlineto
+0 21 rlineto
+-253 276 rlineto
+closepath
+} def
+/P$3z {
+125 0 189 60 rquadto
+64 59 64 195 rquadto
+0 453 rlineto
+-114 0 rlineto
+0 -445 rlineto
+0 -168 -154 -168 rquadto
+-115 0 -160 65 rquadto
+-43 64 -43 187 rquadto
+0 360 rlineto
+-114 0 rlineto
+0 -696 rlineto
+92 0 rlineto
+17 95 rlineto
+6 0 rlineto
+32 -54 92 -81 rquadto
+60 -26 126 -26 rquadto
+closepath
+} def
+/P$m {
+-156 -304 rlineto
+0 -17 rlineto
+268 -262 rlineto
+59 60 rlineto
+-201 223 rlineto
+115 262 rlineto
+-85 37 rlineto
+closepath
+} def
+/P$2p {
+-126 0 rlineto
+0 -1000 rlineto
+557 0 rlineto
+0 110 rlineto
+-431 0 rlineto
+0 354 rlineto
+404 0 rlineto
+0 110 rlineto
+-404 0 rlineto
+0 423 rlineto
+} def
+/P$l {
+15 0 35 1 rquadto
+21 1 34 3 rquadto
+-15 196 rlineto
+-9 -3 -28 -4 rquadto
+-18 -3 -32 -3 rquadto
+-53 0 -103 20 rquadto
+-48 18 -79 60 rquadto
+-29 40 -29 114 rquadto
+0 389 rlineto
+-207 0 rlineto
+0 -764 rlineto
+157 0 rlineto
+31 128 rlineto
+9 0 rlineto
+34 -57 92 -100 rquadto
+59 -42 135 -42 rquadto
+} def
+/P$o {
+229 -1085 rlineto
+101 0 rlineto
+-17 139 rlineto
+6 0 rlineto
+48 -60 109 -106 rquadto
+62 -45 140 -45 rquadto
+90 0 146 64 rquadto
+56 64 56 192 rquadto
+0 101 -25 195 rquadto
+-25 93 -73 167 rquadto
+-46 73 -115 115 rquadto
+-67 42 -151 42 rquadto
+-75 0 -121 -37 rquadto
+-45 -39 -70 -90 rquadto
+-6 0 rlineto
+-1 21 -7 62 rquadto
+-4 39 -10 64 rquadto
+-68 323 rlineto
+-121 0 rlineto
+closepath
+} def
+/P$14 {
+-89 0 -140 57 rquadto
+-50 56 -59 156 rquadto
+381 0 rlineto
+-1 -95 -45 -154 rquadto
+-42 -59 -135 -59 rquadto
+closepath
+} def
+/P$16 {
+21 0 45 1 rquadto
+25 1 43 6 rquadto
+-15 114 rlineto
+-18 -4 -40 -7 rquadto
+-21 -3 -40 -3 rquadto
+-57 0 -107 32 rquadto
+-50 31 -81 87 rquadto
+-29 56 -29 132 rquadto
+0 400 rlineto
+-123 0 rlineto
+0 -750 rlineto
+101 0 rlineto
+14 137 rlineto
+4 0 rlineto
+37 -62 93 -106 rquadto
+57 -45 135 -45 rquadto
+} def
+/P$2f {
+159 -750 rlineto
+101 0 rlineto
+-15 137 rlineto
+6 0 rlineto
+25 -34 59 -68 rquadto
+34 -35 79 -59 rquadto
+46 -23 103 -23 rquadto
+78 0 118 43 rquadto
+42 43 50 121 rquadto
+4 0 rlineto
+28 -40 67 -78 rquadto
+39 -39 85 -62 rquadto
+48 -25 104 -25 rquadto
+87 0 134 48 rquadto
+48 46 48 135 rquadto
+0 34 -4 62 rquadto
+-4 28 -10 60 rquadto
+-96 456 rlineto
+-125 0 rlineto
+101 -470 rlineto
+6 -32 9 -54 rquadto
+3 -21 3 -43 rquadto
+0 -42 -23 -67 rquadto
+-23 -25 -71 -25 rquadto
+-45 0 -96 34 rquadto
+-50 32 -93 104 rquadto
+-43 70 -68 182 rquadto
+-70 339 rlineto
+-123 0 rlineto
+98 -470 rlineto
+12 -62 12 -92 rquadto
+0 -46 -20 -71 rquadto
+-20 -26 -70 -26 rquadto
+-43 0 -96 32 rquadto
+-51 32 -96 107 rquadto
+-43 73 -70 196 rquadto
+-68 323 rlineto
+-123 0 rlineto
+} def
+/P$2l {
+-259 -365 rlineto
+140 0 rlineto
+192 282 rlineto
+192 -282 rlineto
+139 0 rlineto
+-259 365 rlineto
+273 384 rlineto
+-140 0 rlineto
+-204 -300 rlineto
+-206 300 rlineto
+-139 0 rlineto
+271 -384 rlineto
+} def
+/P$x {
+-76 0 -128 -35 rquadto
+-51 -37 -51 -128 rquadto
+0 -45 12 -98 rquadto
+85 -407 rlineto
+-117 0 rlineto
+12 -56 rlineto
+125 -53 rlineto
+87 -156 rlineto
+71 0 rlineto
+-37 171 rlineto
+189 0 rlineto
+-18 93 rlineto
+-187 0 rlineto
+-87 407 rlineto
+-4 18 -9 42 rquadto
+-3 23 -3 42 rquadto
+0 32 17 54 rquadto
+17 21 56 21 rquadto
+26 0 50 -4 rquadto
+23 -4 50 -12 rquadto
+0 93 rlineto
+-17 7 -53 15 rquadto
+-34 9 -64 9 rquadto
+} def
+/P$2r {
+115 0 164 -64 rquadto
+48 -64 50 -195 rquadto
+0 -25 rlineto
+0 -143 -48 -217 rquadto
+-46 -73 -168 -73 rquadto
+-100 0 -150 79 rquadto
+-48 78 -48 212 rquadto
+0 132 48 207 rquadto
+50 75 153 75 rquadto
+} def
+/P$3n {
+125 0 189 60 rquadto
+64 59 64 195 rquadto
+0 453 rlineto
+-114 0 rlineto
+0 -445 rlineto
+0 -168 -154 -168 rquadto
+-115 0 -160 65 rquadto
+-43 64 -43 187 rquadto
+0 360 rlineto
+-114 0 rlineto
+0 -696 rlineto
+92 0 rlineto
+17 95 rlineto
+6 0 rlineto
+32 -54 92 -81 rquadto
+60 -26 126 -26 rquadto
+} def
+/P$1f {
+0 750 rlineto
+-101 0 rlineto
+-18 -100 rlineto
+-4 0 rlineto
+-35 59 -101 87 rquadto
+-64 26 -135 26 rquadto
+-135 0 -204 -64 rquadto
+-68 -65 -68 -209 rquadto
+0 -490 rlineto
+125 0 rlineto
+0 482 rlineto
+0 179 165 179 rquadto
+125 0 173 -70 rquadto
+48 -70 48 -201 rquadto
+0 -390 rlineto
+123 0 rlineto
+} def
+/P$2u {
+128 0 175 -40 rquadto
+48 -42 48 -123 rquadto
+0 -82 -57 -118 rquadto
+-57 -35 -185 -35 rquadto
+-164 0 rlineto
+0 318 rlineto
+184 0 rlineto
+closepath
+} def
+/P$2g {
+160 -754 rlineto
+107 0 rlineto
+-14 139 rlineto
+0 0 rlineto
+26 -35 62 -70 rquadto
+35 -34 82 -57 rquadto
+48 -25 109 -25 rquadto
+90 0 140 50 rquadto
+51 50 51 139 rquadto
+0 32 -4 67 rquadto
+-4 32 -10 57 rquadto
+-98 454 rlineto
+-131 0 rlineto
+100 -471 rlineto
+7 -32 10 -53 rquadto
+3 -21 3 -42 rquadto
+0 -89 -95 -89 rquadto
+-45 0 -100 32 rquadto
+-53 31 -100 104 rquadto
+-46 71 -73 195 rquadto
+-70 323 rlineto
+-131 0 rlineto
+} def
+/P$1g {
+28 0 50 18 rquadto
+21 18 21 59 rquadto
+0 39 -21 59 rquadto
+-21 18 -50 18 rquadto
+-29 0 -51 -18 rquadto
+-20 -20 -20 -59 rquadto
+0 -40 20 -59 rquadto
+21 -18 51 -18 rquadto
+closepath
+} def
+/P$1z {
+-100 0 -178 -40 rquadto
+-76 -40 -121 -125 rquadto
+-43 -85 -43 -218 rquadto
+0 -139 45 -225 rquadto
+46 -87 126 -128 rquadto
+79 -40 179 -40 rquadto
+57 0 110 12 rquadto
+53 10 87 28 rquadto
+-39 101 rlineto
+-32 -12 -78 -23 rquadto
+-45 -10 -84 -10 rquadto
+-220 0 -220 284 rquadto
+0 135 53 207 rquadto
+54 71 160 71 rquadto
+60 0 107 -12 rquadto
+46 -12 85 -31 rquadto
+0 109 rlineto
+-37 20 -82 29 rquadto
+-45 10 -109 10 rquadto
+} def
+/P$1d {
+26 0 56 -4 rquadto
+29 -4 48 -9 rquadto
+0 93 rlineto
+-20 9 -56 15 rquadto
+-35 6 -70 6 rquadto
+-59 0 -109 -20 rquadto
+-48 -20 -79 -70 rquadto
+-31 -51 -31 -142 rquadto
+0 -435 rlineto
+-106 0 rlineto
+0 -59 rlineto
+107 -48 rlineto
+50 -159 rlineto
+71 0 rlineto
+0 171 rlineto
+217 0 rlineto
+0 95 rlineto
+-217 0 rlineto
+0 432 rlineto
+0 68 32 101 rquadto
+32 32 85 32 rquadto
+} def
+/P$3l {
+126 0 187 56 rquadto
+60 54 60 176 rquadto
+0 475 rlineto
+-82 0 rlineto
+-21 -98 rlineto
+-4 0 rlineto
+-45 56 -96 84 rquadto
+-50 26 -137 26 rquadto
+-95 0 -157 -50 rquadto
+-62 -50 -62 -156 rquadto
+0 -104 81 -160 rquadto
+82 -56 253 -60 rquadto
+118 -4 rlineto
+0 -40 rlineto
+0 -87 -37 -120 rquadto
+-37 -34 -107 -34 rquadto
+-53 0 -103 15 rquadto
+-50 15 -92 37 rquadto
+-35 -85 rlineto
+45 -25 107 -42 rquadto
+62 -17 131 -17 rquadto
+closepath
+} def
+/P$21 {
+137 0 203 60 rquadto
+65 59 65 190 rquadto
+0 510 rlineto
+-89 0 rlineto
+-23 -106 rlineto
+-6 0 rlineto
+-48 60 -103 90 rquadto
+-53 29 -148 29 rquadto
+-103 0 -170 -53 rquadto
+-67 -54 -67 -170 rquadto
+0 -110 87 -171 rquadto
+89 -60 271 -67 rquadto
+128 -3 rlineto
+0 -45 rlineto
+0 -93 -40 -129 rquadto
+-40 -37 -114 -37 rquadto
+-59 0 -112 18 rquadto
+-53 17 -100 39 rquadto
+-37 -92 rlineto
+48 -26 115 -45 rquadto
+67 -18 140 -18 rquadto
+closepath
+} def
+/P$1t {
+-35 0 -62 -4 rquadto
+-26 -4 -45 -12 rquadto
+0 -98 rlineto
+20 4 43 9 rquadto
+21 4 48 4 rquadto
+45 0 73 -25 rquadto
+29 -25 29 -93 rquadto
+0 -865 rlineto
+123 0 rlineto
+0 862 rlineto
+0 104 -51 164 rquadto
+-50 59 -159 59 rquadto
+} def
+/P$1k {
+0 46 -3 89 rquadto
+-1 40 -3 64 rquadto
+6 0 rlineto
+32 -46 87 -78 rquadto
+56 -32 145 -32 rquadto
+139 0 223 96 rquadto
+85 96 85 290 rquadto
+0 193 -85 292 rquadto
+-85 96 -223 96 rquadto
+-89 0 -145 -31 rquadto
+-54 -32 -87 -78 rquadto
+-9 0 rlineto
+-25 95 rlineto
+-89 0 rlineto
+0 -1064 rlineto
+123 0 rlineto
+0 259 rlineto
+closepath
+} def
+/P$38 {
+-15 23 -48 60 rquadto
+-32 35 -70 73 rquadto
+-35 37 -67 60 rquadto
+-76 0 rlineto
+0 -15 rlineto
+20 -25 42 -57 rquadto
+23 -34 45 -70 rquadto
+21 -35 35 -64 rquadto
+139 0 rlineto
+0 12 rlineto
+} def
+/P$48 {
+-131 0 rlineto
+0 343 rlineto
+139 0 rlineto
+112 0 164 -43 rquadto
+53 -45 53 -132 rquadto
+0 -90 -54 -128 rquadto
+-54 -39 -170 -39 rquadto
+} def
+/P$n {
+-146 -276 rlineto
+0 -18 rlineto
+253 -282 rlineto
+65 54 rlineto
+-192 246 rlineto
+106 239 rlineto
+-85 37 rlineto
+} def
+/P$1 {
+228 0 rlineto
+143 429 rlineto
+12 31 17 64 rquadto
+6 32 7 68 rquadto
+4 0 rlineto
+4 -35 12 -68 rquadto
+7 -32 17 -64 rquadto
+140 -429 rlineto
+225 0 rlineto
+-323 862 rlineto
+-43 118 -128 178 rquadto
+-82 59 -190 59 rquadto
+-35 0 -62 -3 rquadto
+-25 -3 -45 -7 rquadto
+0 -165 rlineto
+15 3 37 6 rquadto
+21 3 45 3 rquadto
+65 0 104 -40 rquadto
+39 -40 56 -95 rquadto
+12 -39 rlineto
+-303 -757 rlineto
+} def
+/P$3i {
+26 0 46 17 rquadto
+20 17 20 54 rquadto
+0 37 -20 56 rquadto
+-20 17 -46 17 rquadto
+-28 0 -48 -17 rquadto
+-18 -18 -18 -56 rquadto
+0 -37 18 -54 rquadto
+20 -17 48 -17 rquadto
+closepath
+} def
+/P$k {
+-207 0 rlineto
+0 -1064 rlineto
+207 0 rlineto
+0 1064 rlineto
+} def
+/P$i {
+0 42 -3 84 rquadto
+-1 42 -4 65 rquadto
+7 0 rlineto
+31 -46 82 -79 rquadto
+51 -32 134 -32 rquadto
+129 0 209 100 rquadto
+79 100 79 293 rquadto
+0 196 -81 298 rquadto
+-81 100 -212 100 rquadto
+-84 0 -132 -29 rquadto
+-48 -31 -79 -68 rquadto
+-14 0 rlineto
+-34 84 rlineto
+-159 0 rlineto
+0 -1064 rlineto
+207 0 rlineto
+0 248 rlineto
+closepath
+} def
+/P$19 {
+137 0 221 96 rquadto
+85 95 85 290 rquadto
+0 192 -85 292 rquadto
+-84 98 -223 98 rquadto
+-87 0 -143 -32 rquadto
+-56 -32 -89 -76 rquadto
+-7 0 rlineto
+1 23 4 60 rquadto
+3 35 3 62 rquadto
+0 307 rlineto
+-123 0 rlineto
+0 -1085 rlineto
+101 0 rlineto
+15 101 rlineto
+6 0 rlineto
+34 -48 87 -81 rquadto
+54 -34 146 -34 rquadto
+closepath
+} def
+/P$34 {
+-193 0 rlineto
+0 -928 rlineto
+531 0 rlineto
+0 160 rlineto
+-337 0 rlineto
+0 239 rlineto
+314 0 rlineto
+0 160 rlineto
+-314 0 rlineto
+0 367 rlineto
+} def
+/P$6 {
+21 29 50 68 rquadto
+29 39 59 75 rquadto
+29 34 53 60 rquadto
+0 18 rlineto
+-139 0 rlineto
+-26 -18 -62 -45 rquadto
+-35 -28 -73 -57 rquadto
+-35 -31 -68 -59 rquadto
+-32 -28 -51 -46 rquadto
+0 -14 rlineto
+232 0 rlineto
+} def
+/P$37 {
+-518 0 rlineto
+0 -928 rlineto
+518 0 rlineto
+0 103 rlineto
+-401 0 rlineto
+0 289 rlineto
+378 0 rlineto
+0 101 rlineto
+-378 0 rlineto
+0 331 rlineto
+401 0 rlineto
+0 103 rlineto
+closepath
+} def
+/P$3m {
+-129 4 -179 40 rquadto
+-50 35 -50 103 rquadto
+0 57 35 85 rquadto
+35 26 92 26 rquadto
+87 0 145 -48 rquadto
+59 -48 59 -150 rquadto
+0 -62 rlineto
+-103 4 rlineto
+} def
+/P$2i {
+-160 0 -253 107 rquadto
+-92 107 -92 295 rquadto
+0 185 85 295 rquadto
+85 107 257 107 rquadto
+65 0 125 -10 rquadto
+59 -10 114 -28 rquadto
+0 109 rlineto
+-54 20 -115 29 rquadto
+-59 10 -140 10 rquadto
+-153 0 -256 -62 rquadto
+-101 -64 -153 -179 rquadto
+-50 -115 -50 -273 rquadto
+0 -151 54 -265 rquadto
+54 -115 162 -181 rquadto
+107 -65 262 -65 rquadto
+157 0 275 59 rquadto
+-50 106 rlineto
+-45 -20 -103 -37 rquadto
+-56 -17 -123 -17 rquadto
+} def
+/P$a {
+87 0 121 -50 rquadto
+35 -51 37 -153 rquadto
+0 -23 rlineto
+0 -110 -34 -170 rquadto
+-34 -59 -126 -59 rquadto
+-68 0 -107 59 rquadto
+-39 59 -39 171 rquadto
+0 112 39 168 rquadto
+39 56 109 56 rquadto
+} def
+/P$w {
+84 0 156 -14 rquadto
+71 -15 114 -50 rquadto
+43 -34 43 -92 rquadto
+0 -35 -25 -59 rquadto
+-23 -23 -75 -23 rquadto
+-67 0 -129 62 rquadto
+-62 62 -93 176 rquadto
+9 0 rlineto
+} def
+/P$45 {
+-81 0 -129 53 rquadto
+-46 51 -56 145 rquadto
+354 0 rlineto
+-1 -89 -42 -143 rquadto
+-39 -54 -126 -54 rquadto
+closepath
+} def
+/P$49 {
+0 43 -3 82 rquadto
+-1 37 -3 59 rquadto
+6 0 rlineto
+29 -43 81 -73 rquadto
+53 -29 134 -29 rquadto
+129 0 207 90 rquadto
+79 89 79 268 rquadto
+0 179 -79 270 rquadto
+-79 90 -207 90 rquadto
+-81 0 -134 -29 rquadto
+-51 -29 -81 -71 rquadto
+-9 0 rlineto
+-23 89 rlineto
+-81 0 rlineto
+0 -987 rlineto
+114 0 rlineto
+0 240 rlineto
+closepath
+} def
+/P$3w {
+0 123 48 196 rquadto
+50 71 156 71 rquadto
+104 0 154 -71 rquadto
+50 -73 50 -196 rquadto
+0 -123 -50 -193 rquadto
+-50 -70 -156 -70 rquadto
+-106 0 -154 70 rquadto
+-48 70 -48 193 rquadto
+} def
+/P$2j {
+-3 -10 -14 -40 rquadto
+-9 -29 -18 -60 rquadto
+-7 -31 -14 -48 rquadto
+-9 43 -21 85 rquadto
+-12 40 -21 64 rquadto
+-112 301 rlineto
+315 0 rlineto
+-112 -301 rlineto
+} def
+/P$3f {
+-114 0 rlineto
+0 -987 rlineto
+114 0 rlineto
+0 987 rlineto
+} def
+/P$3v {
+0 173 -87 268 rquadto
+-87 93 -237 93 rquadto
+-92 0 -164 -42 rquadto
+-71 -42 -114 -123 rquadto
+-40 -81 -40 -196 rquadto
+0 -171 85 -265 rquadto
+87 -93 237 -93 rquadto
+95 0 167 42 rquadto
+71 42 112 121 rquadto
+40 79 40 195 rquadto
+closepath
+} def
+/P$2 {
+0 115 -82 178 rquadto
+-81 62 -243 62 rquadto
+-79 0 -137 -10 rquadto
+-56 -9 -114 -34 rquadto
+0 -171 rlineto
+62 28 132 46 rquadto
+71 17 126 17 rquadto
+60 0 87 -17 rquadto
+26 -18 26 -48 rquadto
+0 -18 -10 -34 rquadto
+-10 -15 -46 -34 rquadto
+-34 -20 -107 -51 rquadto
+-71 -31 -118 -60 rquadto
+-45 -29 -68 -71 rquadto
+-21 -43 -21 -107 rquadto
+0 -106 82 -159 rquadto
+82 -53 220 -53 rquadto
+71 0 135 14 rquadto
+64 14 132 45 rquadto
+-62 150 rlineto
+-56 -23 -107 -39 rquadto
+-50 -17 -101 -17 rquadto
+-92 0 -92 51 rquadto
+0 17 10 32 rquadto
+12 14 46 31 rquadto
+34 17 101 45 rquadto
+65 26 112 54 rquadto
+48 28 73 71 rquadto
+26 42 26 110 rquadto
+} def
+/P$1c {
+0 132 51 210 rquadto
+53 78 167 78 rquadto
+114 0 167 -78 rquadto
+53 -78 53 -210 rquadto
+0 -132 -53 -207 rquadto
+-53 -76 -167 -76 rquadto
+-115 0 -167 76 rquadto
+-51 75 -51 207 rquadto
+} def
+/P$20 {
+0 109 -81 165 rquadto
+-81 56 -218 56 rquadto
+-78 0 -135 -12 rquadto
+-56 -12 -98 -35 rquadto
+0 -110 rlineto
+43 21 107 40 rquadto
+64 18 129 18 rquadto
+93 0 135 -29 rquadto
+42 -29 42 -79 rquadto
+0 -28 -15 -50 rquadto
+-15 -23 -56 -45 rquadto
+-39 -23 -114 -51 rquadto
+-71 -28 -123 -54 rquadto
+-51 -28 -79 -67 rquadto
+-28 -40 -28 -101 rquadto
+0 -95 76 -146 rquadto
+78 -51 204 -51 rquadto
+68 0 128 14 rquadto
+59 12 110 35 rquadto
+-42 98 rlineto
+-46 -20 -100 -34 rquadto
+-51 -14 -106 -14 rquadto
+-75 0 -115 25 rquadto
+-39 25 -39 67 rquadto
+0 29 17 51 rquadto
+18 21 60 42 rquadto
+43 20 115 48 rquadto
+70 26 120 54 rquadto
+51 28 78 68 rquadto
+26 39 26 98 rquadto
+} def
+/P$1y {
+-123 0 -201 -70 rquadto
+-76 -70 -76 -209 rquadto
+0 -101 26 -190 rquadto
+28 -90 78 -159 rquadto
+51 -68 125 -107 rquadto
+73 -40 162 -40 rquadto
+48 0 96 9 rquadto
+50 9 89 26 rquadto
+-34 101 rlineto
+-28 -12 -67 -23 rquadto
+-39 -10 -82 -10 rquadto
+-79 0 -140 54 rquadto
+-59 53 -93 143 rquadto
+-32 89 -32 195 rquadto
+0 85 43 132 rquadto
+43 46 120 46 rquadto
+50 0 93 -14 rquadto
+43 -14 87 -32 rquadto
+0 103 rlineto
+-39 20 -87 32 rquadto
+-48 12 -106 12 rquadto
+} def
+/P$d {
+0 764 rlineto
+-207 0 rlineto
+0 -764 rlineto
+207 0 rlineto
+} def
+/P$29 {
+-93 0 -145 75 rquadto
+-51 75 -51 214 rquadto
+0 137 50 210 rquadto
+51 73 150 73 rquadto
+114 0 165 -60 rquadto
+51 -60 51 -195 rquadto
+0 -29 rlineto
+0 -154 -53 -220 rquadto
+-53 -67 -167 -67 rquadto
+} def
+/P$35 {
+0 -59 32 -82 rquadto
+32 -25 79 -25 rquadto
+45 0 78 25 rquadto
+32 23 32 82 rquadto
+0 57 -32 84 rquadto
+-32 25 -78 25 rquadto
+-46 0 -79 -25 rquadto
+-32 -26 -32 -84 rquadto
+closepath
+} def
+/P$4c {
+0 101 -75 153 rquadto
+-75 51 -203 51 rquadto
+-73 0 -126 -12 rquadto
+-51 -10 -92 -31 rquadto
+0 -104 rlineto
+42 21 101 39 rquadto
+59 17 120 17 rquadto
+85 0 125 -28 rquadto
+39 -28 39 -73 rquadto
+0 -26 -14 -46 rquadto
+-14 -21 -51 -42 rquadto
+-35 -20 -104 -46 rquadto
+-68 -26 -117 -51 rquadto
+-46 -26 -73 -62 rquadto
+-26 -37 -26 -93 rquadto
+0 -89 71 -135 rquadto
+73 -48 190 -48 rquadto
+62 0 117 12 rquadto
+56 12 104 34 rquadto
+-39 90 rlineto
+-43 -18 -92 -31 rquadto
+-48 -12 -98 -12 rquadto
+-70 0 -107 23 rquadto
+-37 21 -37 60 rquadto
+0 28 17 48 rquadto
+17 20 56 39 rquadto
+40 18 106 45 rquadto
+67 23 112 50 rquadto
+46 26 71 64 rquadto
+25 35 25 92 rquadto
+closepath
+} def
+/P$27 {
+21 0 45 1 rquadto
+25 1 43 6 rquadto
+-15 114 rlineto
+-18 -4 -40 -7 rquadto
+-21 -3 -40 -3 rquadto
+-57 0 -107 32 rquadto
+-50 31 -81 87 rquadto
+-29 56 -29 132 rquadto
+0 400 rlineto
+-123 0 rlineto
+0 -750 rlineto
+101 0 rlineto
+14 137 rlineto
+4 0 rlineto
+37 -62 93 -106 rquadto
+57 -45 135 -45 rquadto
+closepath
+} def
+/P$32 {
+-67 -220 rlineto
+-337 0 rlineto
+-67 220 rlineto
+-212 0 rlineto
+328 -932 rlineto
+240 0 rlineto
+328 932 rlineto
+-212 0 rlineto
+closepath
+} def
+1 0.99 0.91 setrgbcolor
+187100 70400 700 13150 250 roundrect
+closepath eofill
+100 setlinewidth
+1 0.7 0 setrgbcolor
+187100 70400 700 13150 250 roundrect
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+83665 14570 moveto
+P$0
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+83750 14082 moveto
+P$1
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+85192 14620 moveto
+P$2
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+85681 14693 moveto
+P$3
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+86273 14068 moveto
+P$4
+86275 14216 moveto
+P$5
+86229 13774 moveto
+P$6
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+87656 14068 moveto
+P$7
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+88473 14068 moveto
+P$4
+88475 14216 moveto
+P$8
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+89601 14860 moveto
+P$9
+89673 14693 moveto
+P$a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+90573 14068 moveto
+P$4
+90575 14216 moveto
+P$8
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+91854 14285 moveto
+P$b
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92773 14068 moveto
+P$4
+92775 14216 moveto
+P$8
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93792 14620 moveto
+P$2
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94281 14693 moveto
+P$3
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94664 13782 moveto
+P$c
+94767 14082 moveto
+P$d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95653 14462 moveto
+P$e
+95126 14462 moveto
+P$f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96293 14068 moveto
+P$g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+97550 14846 moveto
+P$h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98556 14068 moveto
+P$7
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+99956 14068 moveto
+P$7
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+101153 14462 moveto
+P$e
+100626 14462 moveto
+P$f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+101567 14030 moveto
+P$i
+101717 14234 moveto
+P$j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102364 13782 moveto
+P$c
+102467 14082 moveto
+P$d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102867 14846 moveto
+P$k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103164 13782 moveto
+P$c
+103267 14082 moveto
+P$d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103773 14068 moveto
+P$4
+103775 14216 moveto
+P$5
+103729 13774 moveto
+P$6
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+104685 14068 moveto
+P$l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+105173 14068 moveto
+P$4
+105175 14216 moveto
+P$5
+fill
+gsave
+1 0.8086 scale
+1 0.92 0.93 setrgbcolor
+newpath
+179191 27954 6991 0 360 arc
+closepath eofill
+50 setlinewidth
+0.71 0.1 0.1 setrgbcolor
+newpath
+179191 27954 6991 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+174857 20159 moveto
+P$m
+175122 20159 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175310 20570 moveto
+P$o
+175708 20147 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176180 20234 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177088 20245 moveto
+P$r
+177096 20144 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177510 20570 moveto
+P$o
+177908 20147 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178380 20234 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179240 19359 moveto
+P$t
+178980 20234 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179680 20248 moveto
+P$v
+179563 19811 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180300 20248 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180811 20248 moveto
+P$y
+180852 20147 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181640 19359 moveto
+P$t
+181380 20234 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181780 20234 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+182680 20248 moveto
+P$v
+182563 19811 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+183382 20159 moveto
+P$10
+183121 20150 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177061 21613 moveto
+P$12
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177900 21377 moveto
+P$13
+177899 21477 moveto
+P$14
+178088 21083 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178760 21377 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179300 21377 moveto
+P$13
+179299 21477 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180160 21377 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180933 22141 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181500 21377 moveto
+P$13
+181499 21477 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175768 23284 moveto
+P$19
+175744 23387 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176963 23671 moveto
+P$1b
+176396 23671 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177460 23284 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177961 23960 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178500 23284 moveto
+P$13
+178499 23384 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179355 23393 moveto
+P$1e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179800 23284 moveto
+P$13
+179799 23384 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180938 23298 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181272 23017 moveto
+P$1g
+181333 23298 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181733 24048 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+182133 24048 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+182700 23284 moveto
+P$13
+182699 23384 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176675 25969 moveto
+P$1i
+176696 25867 moveto
+P$1j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177600 25191 moveto
+P$13
+177599 25291 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178633 25150 moveto
+P$1k
+178844 25294 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179472 24923 moveto
+P$1g
+179533 25205 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180100 25191 moveto
+P$13
+180099 25291 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180971 25191 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181999 25747 moveto
+P$1n
+fill
+gsave
+1 0.6452 scale
+1 0.92 0.93 setrgbcolor
+newpath
+161886 35024 6736 0 360 arc
+closepath eofill
+50 setlinewidth
+0.71 0.1 0.1 setrgbcolor
+newpath
+161886 35024 6736 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+157551 21216 moveto
+P$m
+157817 21216 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158005 21627 moveto
+P$o
+158403 21203 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158875 21291 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159783 21302 moveto
+P$r
+159791 21200 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160205 21627 moveto
+P$o
+160603 21203 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161075 21291 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161934 20416 moveto
+P$t
+161675 21291 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162375 21305 moveto
+P$v
+162258 20867 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162995 21305 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163506 21305 moveto
+P$y
+163547 21203 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164334 20416 moveto
+P$t
+164075 21291 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164475 21291 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+165375 21305 moveto
+P$v
+165258 20867 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+166076 21216 moveto
+P$10
+165816 21206 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159339 22930 moveto
+P$1o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160183 22447 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160517 22166 moveto
+P$1g
+160578 22447 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161020 23197 moveto
+P$1p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161905 22433 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162445 22433 moveto
+P$13
+162444 22533 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163478 23197 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164045 22433 moveto
+P$13
+164044 22533 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+165044 22990 moveto
+P$1n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158862 24340 moveto
+P$19
+158839 24443 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159755 24340 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160658 24728 moveto
+P$1b
+160091 24728 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161162 24340 moveto
+P$19
+161139 24443 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162055 24340 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162367 24073 moveto
+P$1g
+162428 24354 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162995 24340 moveto
+P$13
+162994 24440 moveto
+P$14
+163183 24046 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163756 25017 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164295 24340 moveto
+P$13
+164294 24440 moveto
+P$14
+164483 24046 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+165294 24896 moveto
+P$1n
+fill
+gsave
+1 0.3499 scale
+1 0.92 0.93 setrgbcolor
+newpath
+133579 118735 8429 0 360 arc
+closepath eofill
+50 setlinewidth
+0.71 0.1 0.1 setrgbcolor
+newpath
+133579 118735 8429 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+128595 40994 moveto
+P$m
+128860 40994 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+129048 41405 moveto
+P$o
+129446 40982 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+129918 41069 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+130826 41080 moveto
+P$r
+130834 40979 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+131248 41405 moveto
+P$o
+131646 40982 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+132118 41069 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+132978 40194 moveto
+P$t
+132718 41069 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+133418 41083 moveto
+P$v
+133301 40646 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+134039 41083 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+134549 41083 moveto
+P$y
+134590 40982 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+135378 40194 moveto
+P$t
+135118 41069 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+135518 41069 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+136418 41083 moveto
+P$v
+136301 40646 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+137120 40994 moveto
+P$10
+136859 40985 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+128442 42976 moveto
+P$1q
+128171 42253 moveto
+P$1r
+128689 42023 moveto
+P$1s
+128610 43312 moveto
+P$1t
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+129751 42599 moveto
+P$1b
+129184 42599 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+130526 42226 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+131049 42889 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+131589 42212 moveto
+P$13
+131587 42312 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+132448 42212 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+133726 42226 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+134359 42212 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+135421 42171 moveto
+P$1k
+135632 42315 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+136260 41945 moveto
+P$1g
+136321 42226 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+136889 42212 moveto
+P$13
+136887 42312 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+137759 42212 moveto
+P$1u
+fill
+gsave
+1 0.3285 scale
+1 0.92 0.93 setrgbcolor
+newpath
+154388 126528 8888 0 360 arc
+closepath eofill
+50 setlinewidth
+0.71 0.1 0.1 setrgbcolor
+newpath
+154388 126528 8888 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+149311 40988 moveto
+P$m
+149577 40988 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+149765 41399 moveto
+P$o
+150163 40975 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+150635 41063 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+151543 41074 moveto
+P$r
+151551 40972 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+151965 41399 moveto
+P$o
+152363 40975 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+152835 41063 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+153694 40188 moveto
+P$t
+153435 41063 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+154135 41077 moveto
+P$v
+154018 40639 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+154755 41077 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+155266 41077 moveto
+P$y
+155307 40975 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+156094 40188 moveto
+P$t
+155835 41063 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+156235 41063 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+157135 41077 moveto
+P$v
+157018 40639 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+157836 40988 moveto
+P$10
+157576 40978 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+148572 42970 moveto
+P$1v
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+150068 42593 moveto
+P$1b
+149501 42593 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+150480 42984 moveto
+P$1i
+150501 42882 moveto
+P$1j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+151177 41938 moveto
+P$1g
+151238 42220 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+151860 42315 moveto
+P$1e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+152077 41938 moveto
+P$1g
+152138 42220 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+152705 42205 moveto
+P$13
+152704 42305 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+153565 42205 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+154843 42220 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+155476 42205 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+156538 42165 moveto
+P$1k
+156749 42309 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+157377 41938 moveto
+P$1g
+157438 42220 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158005 42205 moveto
+P$13
+158004 42305 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158876 42205 moveto
+P$1u
+fill
+gsave
+1 0.2948 scale
+1 0.92 0.93 setrgbcolor
+newpath
+176515 140892 9765 0 360 arc
+closepath eofill
+50 setlinewidth
+0.71 0.1 0.1 setrgbcolor
+newpath
+176515 140892 9765 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171406 40878 moveto
+P$m
+171672 40878 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171859 41289 moveto
+P$o
+172258 40865 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172730 40953 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173637 40964 moveto
+P$r
+173645 40862 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+174059 41289 moveto
+P$o
+174458 40865 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+174930 40953 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175789 40078 moveto
+P$t
+175530 40953 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176230 40967 moveto
+P$v
+176112 40529 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176850 40967 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177361 40967 moveto
+P$y
+177401 40865 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178189 40078 moveto
+P$t
+177930 40953 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178330 40953 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179230 40967 moveto
+P$v
+179112 40529 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179931 40878 moveto
+P$10
+179670 40868 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170044 42592 moveto
+P$1o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170887 42110 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171517 42096 moveto
+P$19
+171494 42199 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172417 42096 moveto
+P$19
+172394 42199 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173309 42096 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173622 41828 moveto
+P$1g
+173683 42110 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+174783 42096 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175550 42096 moveto
+P$13
+175548 42196 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176409 42096 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177687 42110 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178320 42096 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179383 42055 moveto
+P$1k
+179594 42199 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180222 41828 moveto
+P$1g
+180283 42110 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180850 42096 moveto
+P$13
+180848 42196 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181720 42096 moveto
+P$1u
+fill
+gsave
+1 0.6457 scale
+0.89 0.95 0.99 setrgbcolor
+newpath
+103481 35028 6531 0 360 arc
+closepath eofill
+50 setlinewidth
+0.08 0.4 0.75 setrgbcolor
+newpath
+103481 35028 6531 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+99671 21108 moveto
+P$m
+99937 21108 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100193 21183 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100903 21194 moveto
+P$r
+100911 21092 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+101701 21197 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102226 21197 moveto
+P$y
+102267 21096 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103015 21197 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103526 21197 moveto
+P$y
+103567 21096 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+104354 20308 moveto
+P$t
+104095 21183 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+104495 21183 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+105395 21197 moveto
+P$v
+105278 20760 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+106096 21108 moveto
+P$10
+105836 21099 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+99426 23104 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100478 22713 moveto
+P$1b
+99911 22713 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100986 22326 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102014 22882 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102853 22340 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103248 23090 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103776 23002 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+104315 22326 moveto
+P$13
+104314 22426 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+105175 22326 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+105948 23090 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+106515 22326 moveto
+P$13
+106514 22426 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100976 25011 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102028 24620 moveto
+P$1b
+101461 24620 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102536 24233 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103326 24909 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103925 24233 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+104459 24234 moveto
+P$21
+104495 24634 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+105226 24909 moveto
+P$23
+fill
+gsave
+1 0.8114 scale
+0.89 0.95 0.99 setrgbcolor
+newpath
+79578 51188 5278 0 360 arc
+closepath eofill
+50 setlinewidth
+0.08 0.4 0.75 setrgbcolor
+newpath
+79578 51188 5278 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+76294 40182 moveto
+P$m
+76559 40182 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+76816 40257 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+77525 40268 moveto
+P$r
+77533 40166 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+78323 40271 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+78848 40271 moveto
+P$y
+78889 40169 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+79637 40271 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+80148 40271 moveto
+P$y
+80189 40169 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+80977 39382 moveto
+P$t
+80717 40257 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+81117 40257 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+82017 40271 moveto
+P$v
+81900 39833 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+82719 40182 moveto
+P$10
+82458 40172 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+78128 41163 moveto
+P$24
+78117 41271 moveto
+P$25
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+78931 41401 moveto
+P$21
+78967 41801 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+79330 41413 moveto
+P$26
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+80437 41399 moveto
+P$13
+80436 41499 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+81297 41399 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+77370 44070 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+77937 43306 moveto
+P$13
+77936 43406 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+78970 44070 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+79900 43694 moveto
+P$1b
+79333 43694 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+79930 43320 moveto
+P$26
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+81037 43306 moveto
+P$13
+81036 43406 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+81897 43306 moveto
+P$27
+fill
+gsave
+1 0.7729 scale
+0.89 0.95 0.99 setrgbcolor
+newpath
+95399 53772 6999 0 360 arc
+closepath eofill
+50 setlinewidth
+0.08 0.4 0.75 setrgbcolor
+newpath
+95399 53772 6999 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+91588 38957 moveto
+P$m
+91853 38957 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92110 39032 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92819 39043 moveto
+P$r
+92827 38942 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93617 39046 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94142 39046 moveto
+P$y
+94183 38945 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94932 39046 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95442 39046 moveto
+P$y
+95483 38945 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96271 38157 moveto
+P$t
+96011 39032 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96411 39032 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+97311 39046 moveto
+P$v
+97194 38609 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98013 38957 moveto
+P$10
+97752 38948 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+91230 40731 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+91503 39908 moveto
+P$1g
+91564 40189 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92107 40175 moveto
+P$28
+92124 40278 moveto
+P$29
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93102 40175 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93925 40177 moveto
+P$21
+93961 40577 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94564 40939 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95132 40175 moveto
+P$13
+95130 40275 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95991 40175 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+97269 40189 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+97902 40175 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98732 40175 moveto
+P$13
+98730 40275 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+90714 42846 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+91282 42082 moveto
+P$13
+91280 42182 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92280 42638 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93249 42082 moveto
+P$19
+93225 42185 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94141 42082 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95044 42469 moveto
+P$1b
+94477 42469 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95314 42041 moveto
+P$1k
+95525 42185 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96214 42846 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96782 42082 moveto
+P$13
+96780 42182 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98114 42082 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98882 42082 moveto
+P$13
+98880 42182 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+90957 44767 moveto
+P$1i
+90977 44665 moveto
+P$1j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+91882 43989 moveto
+P$13
+91880 44089 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92914 44753 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93475 43990 moveto
+P$21
+93511 44390 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95214 43989 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95975 43990 moveto
+P$21
+96011 44390 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96553 43721 moveto
+P$1g
+96614 44003 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+97380 44545 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98244 44376 moveto
+P$1b
+97677 44376 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+98752 43989 moveto
+P$1u
+fill
+gsave
+1 0.3627 scale
+0.89 0.95 0.99 setrgbcolor
+newpath
+113789 114595 7889 0 360 arc
+closepath eofill
+50 setlinewidth
+0.08 0.4 0.75 setrgbcolor
+newpath
+113789 114595 7889 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+109818 40906 moveto
+P$m
+110084 40906 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+110340 40981 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+111050 40992 moveto
+P$r
+111058 40890 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+111848 40995 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+112373 40995 moveto
+P$y
+112414 40894 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+113162 40995 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+113673 40995 moveto
+P$y
+113714 40894 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+114501 40106 moveto
+P$t
+114242 40981 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+114642 40981 moveto
+P$q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+115542 40995 moveto
+P$v
+115425 40558 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+116243 40906 moveto
+P$10
+115983 40897 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+108464 41888 moveto
+P$2a
+108458 41997 moveto
+P$2b
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+109362 42124 moveto
+P$13
+109361 42224 moveto
+P$14
+109550 41830 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+110361 42680 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+110634 41857 moveto
+P$1g
+110695 42138 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+111095 42888 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+111434 41857 moveto
+P$1g
+111495 42138 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+112062 42124 moveto
+P$13
+112061 42224 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+112922 42124 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+114200 42138 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+114833 42124 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+115895 42083 moveto
+P$1k
+116106 42227 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+116956 42125 moveto
+P$21
+116992 42525 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+117534 41857 moveto
+P$1g
+117595 42138 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+117995 42888 moveto
+P$2c
+fill
+gsave
+1 0.8094 scale
+0.91 0.96 0.91 setrgbcolor
+newpath
+170624 74140 6374 0 360 arc
+closepath eofill
+50 setlinewidth
+0.18 0.49 0.2 setrgbcolor
+newpath
+170624 74140 6374 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167290 57547 moveto
+P$m
+167556 57547 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168045 57637 moveto
+P$y
+168085 57535 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168845 57637 moveto
+P$2d
+168887 57535 moveto
+P$2e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169413 57622 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170873 56747 moveto
+P$t
+170613 57622 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171009 57622 moveto
+P$2g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172115 57547 moveto
+P$10
+171854 57538 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+166826 59529 moveto
+P$2h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167643 58765 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168177 58767 moveto
+P$21
+168213 59167 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168756 58498 moveto
+P$1g
+168817 58779 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169345 59442 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169884 58765 moveto
+P$13
+169882 58865 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170743 58765 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171517 59529 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172084 58765 moveto
+P$13
+172082 58865 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173082 59321 moveto
+P$1n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+166395 61450 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167446 61059 moveto
+P$1b
+166879 61059 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167954 60672 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168745 61349 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169343 60672 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169877 60674 moveto
+P$21
+169913 61074 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170645 61349 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171382 61228 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172259 61450 moveto
+P$1i
+172279 61349 moveto
+P$1j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173184 60672 moveto
+P$13
+173182 60772 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167367 63343 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168296 62966 moveto
+P$1b
+167729 62966 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168745 63357 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169427 62580 moveto
+P$21
+169463 62980 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170195 63255 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170506 62312 moveto
+P$1g
+170567 62593 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171496 62966 moveto
+P$1b
+170929 62966 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172004 62579 moveto
+P$1u
+fill
+gsave
+1 0.3349 scale
+0.91 0.96 0.91 setrgbcolor
+newpath
+144318 231349 8318 0 360 arc
+closepath eofill
+50 setlinewidth
+0.18 0.49 0.2 setrgbcolor
+newpath
+144318 231349 8318 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+141142 76715 moveto
+P$m
+141408 76715 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+141897 76804 moveto
+P$y
+141938 76702 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+142697 76804 moveto
+P$2d
+142739 76702 moveto
+P$2e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+143266 76790 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+144725 75915 moveto
+P$t
+144466 76790 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+144861 76790 moveto
+P$2g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+145967 76715 moveto
+P$10
+145706 76705 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+138641 77793 moveto
+P$2i
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+139445 77932 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+139986 77932 moveto
+P$13
+139984 78032 moveto
+P$14
+140174 77639 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+140786 77932 moveto
+P$13
+140784 78032 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+141645 77932 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+142924 77946 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+143556 77932 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+144797 78710 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+145849 78320 moveto
+P$1b
+145281 78320 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+146356 77932 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+147147 78609 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+147745 77932 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+148280 77934 moveto
+P$21
+148316 78334 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+149047 78609 moveto
+P$23
+fill
+gsave
+1 0.6672 scale
+0.91 0.96 0.91 setrgbcolor
+newpath
+162215 116125 6115 0 360 arc
+closepath eofill
+50 setlinewidth
+0.18 0.49 0.2 setrgbcolor
+newpath
+162215 116125 6115 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159065 75879 moveto
+P$m
+159330 75879 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159819 75968 moveto
+P$y
+159860 75866 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160619 75968 moveto
+P$2d
+160662 75866 moveto
+P$2e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161188 75954 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162648 75079 moveto
+P$t
+162388 75954 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162783 75954 moveto
+P$2g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163890 75879 moveto
+P$10
+163629 75869 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158160 76861 moveto
+P$2a
+158154 76970 moveto
+P$2b
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159058 77097 moveto
+P$13
+159057 77197 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159929 77097 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161121 77484 moveto
+P$1b
+160554 77484 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161896 77111 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162333 77861 moveto
+P$1p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163158 77097 moveto
+P$13
+163157 77197 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163791 77861 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164358 77097 moveto
+P$13
+164357 77197 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+165218 77097 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158796 79017 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159429 79003 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160669 79781 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161721 79391 moveto
+P$1b
+161154 79391 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162229 79003 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163019 79680 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163618 79003 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164152 79005 moveto
+P$21
+164188 79405 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164919 79680 moveto
+P$23
+fill
+gsave
+1 0.5588 scale
+0.91 0.96 0.91 setrgbcolor
+newpath
+178999 138722 7199 0 360 arc
+closepath eofill
+50 setlinewidth
+0.18 0.49 0.2 setrgbcolor
+newpath
+178999 138722 7199 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175986 75714 moveto
+P$m
+176252 75714 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176741 75803 moveto
+P$y
+176782 75702 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177541 75803 moveto
+P$2d
+177583 75702 moveto
+P$2e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178110 75789 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179569 74914 moveto
+P$t
+179310 75789 moveto
+P$u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179705 75789 moveto
+P$2g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180811 75714 moveto
+P$10
+180550 75705 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176433 77696 moveto
+P$1q
+176163 76972 moveto
+P$2j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177039 76932 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177591 77710 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178113 76944 moveto
+P$2k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178952 76665 moveto
+P$1g
+179013 76946 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179455 77696 moveto
+P$1p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180280 76932 moveto
+P$13
+180279 77032 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181139 76932 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+174191 79617 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175243 79226 moveto
+P$1b
+174675 79226 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175750 78839 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176541 79515 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177139 78839 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177674 78840 moveto
+P$21
+177710 79240 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178441 79515 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179380 78839 moveto
+P$13
+179379 78939 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180068 79218 moveto
+P$2l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180947 78839 moveto
+P$19
+180924 78942 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181552 78571 moveto
+P$1g
+181613 78853 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+182239 78839 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+182780 78839 moveto
+P$13
+182779 78939 moveto
+P$14
+182968 78545 moveto
+P$2m
+fill
+gsave
+1 0.5877 scale
+1 0.95 0.88 setrgbcolor
+newpath
+11297 70679 8997 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+11297 70679 8997 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6188 39075 moveto
+P$m
+6453 39075 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7017 39164 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7619 39161 moveto
+P$r
+7627 39060 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8111 39150 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9241 39486 moveto
+P$o
+9639 39063 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10331 39164 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10842 39164 moveto
+P$y
+10883 39063 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11749 39164 moveto
+P$2n
+11739 39063 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12210 39150 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12911 39164 moveto
+P$v
+12794 38727 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+13613 39075 moveto
+P$10
+13352 39066 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7435 41057 moveto
+P$2p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8275 40295 moveto
+P$21
+8311 40695 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9092 41071 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9742 40970 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10619 40307 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11241 40293 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11781 40293 moveto
+P$13
+11780 40393 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12641 40293 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+4325 42201 moveto
+P$21
+4361 42601 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+5469 42214 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+5992 42876 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6894 42587 moveto
+P$1b
+6327 42587 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7864 42200 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8625 42201 moveto
+P$21
+8661 42601 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9392 42876 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9703 41933 moveto
+P$1g
+9764 42214 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10541 42980 moveto
+P$2q
+10328 42876 moveto
+P$2r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11569 42214 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12131 42200 moveto
+P$13
+12130 42300 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+13464 42200 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+14231 42200 moveto
+P$13
+14230 42300 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+15102 42200 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+15892 42876 moveto
+P$23
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7064 44871 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7631 44107 moveto
+P$13
+7630 44207 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8630 44663 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9364 44871 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10294 44494 moveto
+P$1b
+9727 44494 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10324 44121 moveto
+P$26
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11431 44107 moveto
+P$13
+11430 44207 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12291 44107 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+13030 44663 moveto
+P$1n
+fill
+gsave
+1 0.7292 scale
+1 0.95 0.88 setrgbcolor
+newpath
+9119 82262 6019 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+9119 82262 6019 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+5335 58548 moveto
+P$m
+5601 58548 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6165 58637 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6766 58634 moveto
+P$r
+6774 58532 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7258 58623 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8388 58959 moveto
+P$o
+8787 58535 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9479 58637 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9990 58637 moveto
+P$y
+10030 58535 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10896 58637 moveto
+P$2n
+10887 58535 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11357 58623 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12058 58637 moveto
+P$v
+11941 58199 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12760 58548 moveto
+P$10
+12499 58538 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7163 60529 moveto
+P$2s
+7094 59223 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8212 59765 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8979 59765 moveto
+P$13
+8977 59865 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9740 60442 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10240 60442 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10838 59765 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11379 59765 moveto
+P$13
+11377 59865 moveto
+P$14
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6538 62452 moveto
+P$2q
+6326 62349 moveto
+P$2r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7566 61686 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7901 61405 moveto
+P$1g
+7962 61686 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8490 62349 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8990 62349 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+9523 61674 moveto
+P$21
+9558 62074 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10399 61672 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11240 62450 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11929 61672 moveto
+P$13
+11927 61772 moveto
+P$14
+fill
+gsave
+1 0.7294 scale
+1 0.95 0.88 setrgbcolor
+newpath
+24622 82272 5972 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+24622 82272 5972 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+20837 58611 moveto
+P$m
+21103 58611 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+21667 58701 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22269 58697 moveto
+P$r
+22277 58596 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22761 58686 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23891 59022 moveto
+P$o
+24289 58599 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24981 58701 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25492 58701 moveto
+P$y
+25533 58599 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26398 58701 moveto
+P$2n
+26389 58599 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26859 58686 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27561 58701 moveto
+P$v
+27444 58263 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28262 58611 moveto
+P$10
+28002 58602 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22142 60065 moveto
+P$12
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22981 59829 moveto
+P$13
+22980 59929 moveto
+P$14
+23169 59535 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23841 59829 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24381 59829 moveto
+P$13
+24380 59929 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25241 59829 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26014 60593 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26581 59829 moveto
+P$13
+26580 59929 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27580 60385 moveto
+P$1n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22003 61469 moveto
+P$1g
+22064 61750 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23164 61736 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23998 61736 moveto
+P$19
+23975 61839 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24825 61738 moveto
+P$21
+24861 62138 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25223 61750 moveto
+P$26
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26331 61736 moveto
+P$13
+26330 61836 moveto
+P$14
+26519 61442 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27330 62292 moveto
+P$1n
+fill
+gsave
+1 0.7291 scale
+1 0.95 0.88 setrgbcolor
+newpath
+24619 106257 6069 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+24619 106257 6069 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+20835 75984 moveto
+P$m
+21101 75984 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+21665 76073 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22266 76070 moveto
+P$r
+22274 75968 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22758 76059 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23888 76395 moveto
+P$o
+24286 75971 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24979 76073 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25490 76073 moveto
+P$y
+25530 75971 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26396 76073 moveto
+P$2n
+26386 75971 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26857 76059 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27558 76073 moveto
+P$v
+27441 75635 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28260 75984 moveto
+P$10
+27999 75974 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22032 77965 moveto
+P$1q
+21761 77242 moveto
+P$2j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22646 77201 moveto
+P$19
+22622 77305 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23546 77201 moveto
+P$19
+23522 77305 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24211 77965 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24551 76934 moveto
+P$1g
+24611 77215 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25388 77981 moveto
+P$2q
+25176 77878 moveto
+P$2r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26416 77215 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26979 77201 moveto
+P$13
+26977 77301 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27838 77201 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+21996 79108 moveto
+P$19
+21972 79211 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22829 79108 moveto
+P$13
+22827 79208 moveto
+P$14
+23016 78814 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23699 79108 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24522 79110 moveto
+P$21
+24558 79510 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25161 79872 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25501 78841 moveto
+P$1g
+25561 79122 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26090 79785 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26629 79108 moveto
+P$13
+26627 79208 moveto
+P$14
+26816 78814 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27627 79664 moveto
+P$1n
+fill
+gsave
+1 0.8087 scale
+1 0.95 0.88 setrgbcolor
+newpath
+43491 27974 6891 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+43491 27974 6891 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+39331 20160 moveto
+P$m
+39597 20160 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40161 20249 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40762 20246 moveto
+P$r
+40770 20145 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+41255 20235 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42384 20571 moveto
+P$o
+42783 20148 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43475 20249 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43986 20249 moveto
+P$y
+44026 20148 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44892 20249 moveto
+P$2n
+44883 20148 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+45353 20235 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46055 20249 moveto
+P$v
+45937 19812 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46756 20160 moveto
+P$10
+46495 20151 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+39536 21614 moveto
+P$12
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40375 21378 moveto
+P$13
+40373 21478 moveto
+P$14
+40562 21084 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+41245 21378 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42075 21378 moveto
+P$13
+42073 21478 moveto
+P$14
+42262 21084 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42934 21378 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43475 21378 moveto
+P$13
+43473 21478 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44334 21378 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+45250 22156 moveto
+P$1i
+45270 22055 moveto
+P$1j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46175 21378 moveto
+P$13
+46173 21478 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+47173 21934 moveto
+P$1n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40684 23285 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+41219 23287 moveto
+P$21
+41255 23687 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42092 23285 moveto
+P$19
+42069 23388 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42992 23285 moveto
+P$19
+42969 23388 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44187 23672 moveto
+P$1b
+43620 23672 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44684 23285 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+45186 23962 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+45923 23841 moveto
+P$1n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40230 25301 moveto
+P$1e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40447 24925 moveto
+P$1g
+40508 25206 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+41145 25192 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+41969 25193 moveto
+P$21
+42005 25593 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42845 25192 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43686 25970 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44147 24925 moveto
+P$1g
+44208 25206 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44775 25192 moveto
+P$13
+44773 25292 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+45634 25192 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46373 25748 moveto
+P$1n
+fill
+gsave
+1 0.3782 scale
+1 0.95 0.88 setrgbcolor
+newpath
+47490 109808 7740 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+47490 109808 7740 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43016 40969 moveto
+P$m
+43282 40969 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43846 41058 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44448 41055 moveto
+P$r
+44455 40953 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44940 41044 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46070 41380 moveto
+P$o
+46468 40956 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+47160 41058 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+47671 41058 moveto
+P$y
+47712 40956 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+48577 41058 moveto
+P$2n
+48568 40956 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+49038 41044 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+49740 41058 moveto
+P$v
+49623 40620 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+50441 40969 moveto
+P$10
+50180 40959 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42423 41951 moveto
+P$2t
+42448 42377 moveto
+P$2u
+42263 42482 moveto
+P$2v
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43082 41919 moveto
+P$1g
+43143 42201 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43543 42951 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44104 42188 moveto
+P$21
+44140 42588 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44980 42187 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46743 42187 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+47510 42187 moveto
+P$13
+47509 42287 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+48380 42187 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+49409 42743 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+50248 42201 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+50810 42187 moveto
+P$13
+50809 42287 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+51443 42951 moveto
+P$2c
+fill
+gsave
+1 0.7292 scale
+1 0.95 0.88 setrgbcolor
+newpath
+64819 56962 6019 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+64819 56962 6019 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+61035 40098 moveto
+P$m
+61301 40098 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+61865 40187 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62466 40184 moveto
+P$r
+62474 40082 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62958 40173 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+64088 40509 moveto
+P$o
+64487 40085 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65179 40187 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65690 40187 moveto
+P$y
+65730 40085 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+66596 40187 moveto
+P$2n
+66587 40085 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67057 40173 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67758 40187 moveto
+P$v
+67641 39749 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+68460 40098 moveto
+P$10
+68199 40088 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62663 42079 moveto
+P$2w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63066 41695 moveto
+P$2l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63946 41315 moveto
+P$19
+63923 41419 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65141 41703 moveto
+P$1b
+64574 41703 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65638 41315 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+66140 41992 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+66679 41315 moveto
+P$13
+66677 41415 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67538 41315 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62019 42986 moveto
+P$24
+62008 43094 moveto
+P$25
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63355 43477 moveto
+P$2x
+63223 43482 moveto
+P$2y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63682 43986 moveto
+P$2p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+64626 42986 moveto
+P$2z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65313 43986 moveto
+P$2w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65716 43602 moveto
+P$2l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+66540 44000 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67229 43222 moveto
+P$13
+67227 43322 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67862 43986 moveto
+P$2c
+fill
+gsave
+1 0.7122 scale
+1 0.95 0.88 setrgbcolor
+newpath
+29997 58356 6197 0 360 arc
+closepath eofill
+50 setlinewidth
+0.94 0.42 0 setrgbcolor
+newpath
+29997 58356 6197 0 360 arc
+closepath stroke
+grestore
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26162 40055 moveto
+P$m
+26428 40055 moveto
+P$n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26992 40144 moveto
+P$1y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27594 40141 moveto
+P$r
+27601 40039 moveto
+P$s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28086 40130 moveto
+P$2f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29215 40466 moveto
+P$o
+29614 40042 moveto
+P$p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+30306 40144 moveto
+P$x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+30817 40144 moveto
+P$y
+30858 40042 moveto
+P$z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31723 40144 moveto
+P$2n
+31714 40042 moveto
+P$2o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+32184 40130 moveto
+P$1x
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+32886 40144 moveto
+P$v
+32769 39706 moveto
+P$w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+33587 40055 moveto
+P$10
+33326 40046 moveto
+P$11
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27809 42037 moveto
+P$1q
+27539 41313 moveto
+P$2j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28426 41273 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29250 41274 moveto
+P$21
+29286 41674 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29889 42037 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+30048 41287 moveto
+P$26
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31354 41829 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31856 41273 moveto
+P$13
+31854 41373 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+32715 41273 moveto
+P$27
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26915 43179 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27456 43179 moveto
+P$13
+27454 43279 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28326 43179 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29117 43856 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29650 43181 moveto
+P$21
+29686 43581 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+30289 43139 moveto
+P$1k
+30500 43283 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31128 42912 moveto
+P$1g
+31189 43193 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31589 43943 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31928 42912 moveto
+P$1g
+31989 43193 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+32517 43856 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+33056 43179 moveto
+P$13
+33054 43279 moveto
+P$14
+33244 42886 moveto
+P$2m
+fill
+1 0.95 0.88 setrgbcolor
+newpath
+167200 1400 800 0 360 arc
+closepath eofill
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+167200 1400 800 0 360 arc
+closepath stroke
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+167200 2200 moveto
+167200 4900 lineto
+165900 3000 moveto
+168500 3000 lineto
+167200 4900 moveto
+165900 6400 lineto
+167200 4900 moveto
+168500 6400 lineto
+stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163600 7046 moveto
+P$24
+163589 7154 moveto
+P$25
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164468 7282 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+165371 7670 moveto
+P$1b
+164804 7670 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+165876 7282 moveto
+P$19
+165853 7385 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+166768 7282 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167081 7015 moveto
+P$1g
+167142 7296 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167709 7282 moveto
+P$13
+167707 7382 moveto
+P$14
+167896 6988 moveto
+P$15
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168470 7959 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169003 7284 moveto
+P$21
+169039 7684 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169581 7015 moveto
+P$1g
+169642 7296 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170268 7282 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170809 7282 moveto
+P$13
+170807 7382 moveto
+P$14
+fill
+1 0.95 0.88 setrgbcolor
+newpath
+64500 1400 800 0 360 arc
+closepath eofill
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+64500 1400 800 0 360 arc
+closepath stroke
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+64500 2200 moveto
+64500 4900 lineto
+63200 3000 moveto
+65800 3000 lineto
+64500 4900 moveto
+63200 6400 lineto
+64500 4900 moveto
+65800 6400 lineto
+stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+61585 8046 moveto
+P$30
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62921 7670 moveto
+P$1b
+62354 7670 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63370 8060 moveto
+P$1z
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+64053 7284 moveto
+P$21
+64089 7684 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+64820 7959 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65353 7284 moveto
+P$21
+65389 7684 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65931 7015 moveto
+P$1g
+65992 7296 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+66618 7282 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67159 7282 moveto
+P$13
+67157 7382 moveto
+P$14
+fill
+1 0.95 0.88 setrgbcolor
+newpath
+229600 1400 800 0 360 arc
+closepath eofill
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+229600 1400 800 0 360 arc
+closepath stroke
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+229600 2200 moveto
+229600 4900 lineto
+228300 3000 moveto
+230900 3000 lineto
+229600 4900 moveto
+228300 6400 lineto
+229600 4900 moveto
+230900 6400 lineto
+stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+225262 8046 moveto
+P$1q
+224992 7323 moveto
+P$2j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+225784 8060 moveto
+P$1i
+225804 7959 moveto
+P$1j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+227242 7282 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+227781 7015 moveto
+P$1g
+227842 7296 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+228479 7282 moveto
+P$1m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+229081 7015 moveto
+P$1g
+229142 7296 moveto
+P$1h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+229907 7838 moveto
+P$20
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+230370 7959 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+230968 7282 moveto
+P$16
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+231503 7284 moveto
+P$21
+231539 7684 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+232270 7959 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+232809 7282 moveto
+P$13
+232807 7382 moveto
+P$17
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+233946 7296 moveto
+P$1f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+234568 7282 moveto
+P$27
+fill
+1 0.95 0.88 setrgbcolor
+newpath
+5200 1400 800 0 360 arc
+closepath eofill
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+5200 1400 800 0 360 arc
+closepath stroke
+50 setlinewidth
+0.9 0.32 0 setrgbcolor
+newpath
+5200 2200 moveto
+5200 4900 lineto
+3900 3000 moveto
+6500 3000 lineto
+5200 4900 moveto
+3900 6400 lineto
+5200 4900 moveto
+6500 6400 lineto
+stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+2114 7143 moveto
+P$2i
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+3221 7670 moveto
+P$1b
+2654 7670 moveto
+P$1c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+4192 7282 moveto
+P$1w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+5026 7282 moveto
+P$19
+5003 7385 moveto
+P$1a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+5820 7959 moveto
+P$1d
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6353 7284 moveto
+P$21
+6389 7684 moveto
+P$22
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+6992 7241 moveto
+P$1k
+7203 7385 moveto
+P$1l
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+7892 8046 moveto
+P$18
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+8459 7282 moveto
+P$13
+8457 7382 moveto
+P$14
+fill
+1 1 0.87 setrgbcolor
+newpath
+189800 39300 moveto
+189800 43841 lineto
+223400 43841 lineto
+223400 40300 lineto
+222400 39300 lineto
+189800 39300 lineto
+closepath eofill
+50 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+189800 39300 moveto
+189800 43841 lineto
+223400 43841 lineto
+223400 40300 lineto
+222400 39300 lineto
+189800 39300 lineto
+stroke
+1 1 0.87 setrgbcolor
+newpath
+222400 39300 moveto
+222400 40300 lineto
+223400 40300 lineto
+222400 39300 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+222400 39300 moveto
+222400 40300 lineto
+223400 40300 lineto
+222400 39300 lineto
+stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+190875 41189 moveto
+P$31
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+191884 41189 moveto
+P$32
+191703 40588 moveto
+P$33
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+192410 41189 moveto
+P$34
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+193173 40574 moveto
+P$35
+193173 41099 moveto
+P$36
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+191045 42960 moveto
+P$37
+190981 41746 moveto
+P$38
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+191443 42879 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+192292 42263 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+192757 42972 moveto
+P$3b
+192775 42879 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+193579 42250 moveto
+P$3d
+193578 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+194557 42972 moveto
+P$3b
+194575 42879 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+195379 42250 moveto
+P$3d
+195378 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+196225 42960 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+196507 42032 moveto
+P$3g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+196979 42250 moveto
+P$3d
+196978 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+197575 42604 moveto
+P$3h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+198168 42002 moveto
+P$3i
+198225 42263 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+198864 42768 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+199243 42879 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+199775 42252 moveto
+P$3l
+199807 42624 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+200545 42250 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+201243 42879 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+201650 42824 moveto
+P$3o
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+202523 42121 moveto
+P$3p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+203175 42252 moveto
+P$3l
+203207 42624 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+203725 42261 moveto
+P$3q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+204468 42002 moveto
+P$3i
+204525 42263 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+204979 42250 moveto
+P$3d
+204978 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+205735 42250 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+206457 42972 moveto
+P$3b
+206475 42879 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+207279 42250 moveto
+P$3d
+207278 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+208164 42768 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+208890 42972 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+209325 42261 moveto
+P$3q
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+210275 42252 moveto
+P$3l
+210307 42624 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+211035 42250 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+211457 42250 moveto
+P$3t
+211473 42346 moveto
+P$3u
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+212279 42250 moveto
+P$3d
+212278 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+213164 42768 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+213879 42250 moveto
+P$3d
+213878 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+214543 42879 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+215523 42121 moveto
+P$3p
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+216515 42610 moveto
+P$3v
+215989 42610 moveto
+P$3w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+217045 42250 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+217790 42972 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+218379 42250 moveto
+P$3d
+218378 42344 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+219142 42250 moveto
+P$3x
+219121 42346 moveto
+P$3y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+219843 42879 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+220168 42002 moveto
+P$3i
+220225 42263 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+221015 42610 moveto
+P$3v
+220489 42610 moveto
+P$3w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+221545 42250 moveto
+P$3z
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+157259 25775 moveto
+151723 29442 143075 35172 137926 38583 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+137426 38915 moveto
+971 -163 rlineto
+-554 -112 rlineto
+112 -554 rlineto
+-529 830 rlineto
+137426 38915 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+137426 38915 moveto
+971 -163 rlineto
+-554 -112 rlineto
+112 -554 rlineto
+-529 830 rlineto
+137426 38915 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+148651 32388 moveto
+P$40
+148909 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+149468 31781 moveto
+P$3i
+149525 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+150045 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+150790 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+151225 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+151992 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+152457 32752 moveto
+P$3b
+152475 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+153279 32030 moveto
+P$3d
+153278 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+154209 32405 moveto
+P$42
+153951 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+160236 26861 moveto
+158798 30453 156984 34986 155736 38107 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+155514 38665 moveto
+705 -687 rlineto
+-519 222 rlineto
+-222 -519 rlineto
+37 984 rlineto
+155514 38665 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+155514 38665 moveto
+705 -687 rlineto
+-519 222 rlineto
+-222 -519 rlineto
+37 984 rlineto
+155514 38665 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158451 32388 moveto
+P$40
+158709 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159268 31781 moveto
+P$3i
+159325 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159845 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160590 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161025 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161792 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162257 32752 moveto
+P$3b
+162275 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163079 32030 moveto
+P$3d
+163078 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+164009 32405 moveto
+P$42
+163751 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+164890 26539 moveto
+167710 30161 171497 35025 173997 38235 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+174366 38709 moveto
+-237 -955 rlineto
+-69 561 rlineto
+-561 -69 rlineto
+868 464 rlineto
+174366 38709 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+174366 38709 moveto
+-237 -955 rlineto
+-69 561 rlineto
+-561 -69 rlineto
+868 464 rlineto
+174366 38709 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169751 32388 moveto
+P$40
+170009 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170568 31781 moveto
+P$3i
+170625 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171145 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171890 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172325 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173092 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+173557 32752 moveto
+P$3b
+173575 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+174379 32030 moveto
+P$3d
+174378 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175309 32405 moveto
+P$42
+175051 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+99187 25789 moveto
+96984 27389 94275 29392 91900 31250 curveto
+88917 33583 86076 35940 83646 37994 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+83188 38382 moveto
+945 -275 rlineto
+-563 -47 rlineto
+47 -563 rlineto
+-429 886 rlineto
+83188 38382 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+83188 38382 moveto
+945 -275 rlineto
+-563 -47 rlineto
+47 -563 rlineto
+-429 886 rlineto
+83188 38382 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92051 32388 moveto
+P$40
+92309 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+92868 31781 moveto
+P$3i
+92925 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+93445 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94190 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+94625 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95392 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+95857 32752 moveto
+P$3b
+95875 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+96679 32030 moveto
+P$3d
+96678 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+97609 32405 moveto
+P$42
+97351 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+101541 26630 moveto
+100842 28073 100063 29725 99400 31250 curveto
+98687 32890 98175 34140 97538 35775 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+97321 36335 moveto
+699 -693 rlineto
+-517 227 rlineto
+-227 -517 rlineto
+45 983 rlineto
+97321 36335 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+97321 36335 moveto
+699 -693 rlineto
+-517 227 rlineto
+-227 -517 rlineto
+45 983 rlineto
+97321 36335 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+99551 32388 moveto
+P$40
+99809 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100368 31781 moveto
+P$3i
+100425 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+100945 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+101690 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102125 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+102892 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+103357 32752 moveto
+P$3b
+103375 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+104179 32030 moveto
+P$3d
+104178 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+105109 32405 moveto
+P$42
+104851 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+105633 26585 moveto
+107626 30211 110258 35002 112013 38197 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+112302 38723 moveto
+-82 -981 rlineto
+-158 543 rlineto
+-543 -158 rlineto
+783 596 rlineto
+112302 38723 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+112302 38723 moveto
+-82 -981 rlineto
+-158 543 rlineto
+-543 -158 rlineto
+783 596 rlineto
+112302 38723 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+109051 32388 moveto
+P$40
+109309 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+109868 31781 moveto
+P$3i
+109925 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+110445 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+111190 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+111625 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+112392 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+112857 32752 moveto
+P$3b
+112875 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+113679 32030 moveto
+P$3d
+113678 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+114609 32405 moveto
+P$42
+114351 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+165715 63313 moveto
+160575 66694 153103 71609 148474 74654 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+147973 74984 moveto
+971 -160 rlineto
+-554 -114 rlineto
+114 -554 rlineto
+-532 828 rlineto
+147973 74984 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+147973 74984 moveto
+971 -160 rlineto
+-554 -114 rlineto
+114 -554 rlineto
+-532 828 rlineto
+147973 74984 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+158351 69288 moveto
+P$40
+158609 69288 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159168 68681 moveto
+P$3i
+159225 68942 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+159745 68930 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160490 69652 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+160925 69639 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+161692 68942 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162157 69652 moveto
+P$3b
+162175 69558 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+162979 68930 moveto
+P$3d
+162978 69024 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+163909 69305 moveto
+P$42
+163651 69305 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+168305 64827 moveto
+166969 67578 165569 70461 164316 73041 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+164054 73581 moveto
+752 -634 rlineto
+-534 185 rlineto
+-185 -534 rlineto
+-33 984 rlineto
+164054 73581 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+164054 73581 moveto
+752 -634 rlineto
+-534 185 rlineto
+-185 -534 rlineto
+-33 984 rlineto
+164054 73581 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+166751 69288 moveto
+P$40
+167009 69288 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+167568 68681 moveto
+P$3i
+167625 68942 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168145 68930 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+168890 69652 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+169325 69639 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170092 68942 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+170557 69652 moveto
+P$3b
+170575 69558 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+171379 68930 moveto
+P$3d
+171378 69024 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+172309 69305 moveto
+P$42
+172051 69305 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+172895 64827 moveto
+174236 67588 175642 70486 176896 73069 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+177159 73609 moveto
+-33 -984 rlineto
+-185 534 rlineto
+-534 -185 rlineto
+752 634 rlineto
+177159 73609 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+177159 73609 moveto
+-33 -984 rlineto
+-185 534 rlineto
+-534 -185 rlineto
+752 634 rlineto
+177159 73609 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+175451 69288 moveto
+P$40
+175709 69288 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176268 68681 moveto
+P$3i
+176325 68942 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+176845 68930 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+177590 69652 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178025 69639 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+178792 68942 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+179257 69652 moveto
+P$3b
+179275 69558 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+180079 68930 moveto
+P$3d
+180078 69024 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+181009 69305 moveto
+P$42
+180751 69305 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+10670 46880 moveto
+10337 49639 10005 52388 9690 54997 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+9619 55593 moveto
+504 -845 rlineto
+-445 349 rlineto
+-349 -445 rlineto
+289 941 rlineto
+9619 55593 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+9619 55593 moveto
+504 -845 rlineto
+-445 349 rlineto
+-349 -445 rlineto
+289 941 rlineto
+9619 55593 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+10351 51088 moveto
+P$40
+10609 51088 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11168 50481 moveto
+P$3i
+11225 50742 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+11745 50730 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12490 51452 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+12925 51439 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+13692 50742 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+14157 51452 moveto
+P$3b
+14175 51358 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+14979 50730 moveto
+P$3d
+14978 50824 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+15909 51105 moveto
+P$42
+15651 51105 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+14794 46445 moveto
+16996 49465 19443 52825 21488 55630 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+21842 56115 moveto
+-206 -962 rlineto
+-87 558 rlineto
+-558 -87 rlineto
+853 491 rlineto
+21842 56115 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+21842 56115 moveto
+-206 -962 rlineto
+-87 558 rlineto
+-558 -87 rlineto
+853 491 rlineto
+21842 56115 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+18451 51088 moveto
+P$40
+18709 51088 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+19268 50481 moveto
+P$3i
+19325 50742 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+19845 50730 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+20590 51452 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+21025 51439 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+21792 50742 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22257 51452 moveto
+P$3b
+22275 51358 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23079 50730 moveto
+P$3d
+23078 50824 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24009 51105 moveto
+P$42
+23751 51105 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+24600 64376 moveto
+24600 67008 24600 69772 24600 72422 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+24600 73022 moveto
+400 -900 rlineto
+-400 400 rlineto
+-400 -400 rlineto
+400 900 rlineto
+24600 73022 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+24600 73022 moveto
+400 -900 rlineto
+-400 400 rlineto
+-400 -400 rlineto
+400 900 rlineto
+24600 73022 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24751 69288 moveto
+P$40
+25009 69288 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25779 68930 moveto
+P$3d
+25778 69024 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26375 69283 moveto
+P$3h
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27143 69558 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27679 68930 moveto
+P$3d
+27678 69024 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28445 68930 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29157 69652 moveto
+P$3b
+29175 69558 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+30209 69305 moveto
+P$42
+29951 69305 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+47427 27214 moveto
+48276 28445 49052 29832 49500 31250 curveto
+50272 33692 49782 36003 49006 38075 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+48796 38637 moveto
+690 -702 rlineto
+-514 234 rlineto
+-234 -514 rlineto
+58 983 rlineto
+48796 38637 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+48796 38637 moveto
+690 -702 rlineto
+-514 234 rlineto
+-234 -514 rlineto
+58 983 rlineto
+48796 38637 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+49951 32388 moveto
+P$40
+50209 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+50768 31781 moveto
+P$3i
+50825 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+51345 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+52090 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+52525 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+53292 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+53757 32752 moveto
+P$3b
+53775 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+54579 32030 moveto
+P$3d
+54578 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+55509 32405 moveto
+P$42
+55251 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+49114 25866 moveto
+51511 27349 54265 29230 56500 31250 curveto
+58584 33133 60220 35081 61733 37096 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+62094 37576 moveto
+-220 -959 rlineto
+-79 560 rlineto
+-560 -79 rlineto
+860 479 rlineto
+62094 37576 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+62094 37576 moveto
+-220 -959 rlineto
+-79 560 rlineto
+-560 -79 rlineto
+860 479 rlineto
+62094 37576 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+58351 32388 moveto
+P$40
+58609 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+59168 31781 moveto
+P$3i
+59225 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+59745 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+60490 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+60925 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+61692 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62157 32752 moveto
+P$3b
+62175 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62979 32030 moveto
+P$3d
+62978 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63909 32405 moveto
+P$42
+63651 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+42078 28054 moveto
+41475 29773 40661 31624 39600 33150 curveto
+38204 35158 36685 36613 34878 38039 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+34407 38411 moveto
+954 -243 rlineto
+-561 -66 rlineto
+66 -561 rlineto
+-458 871 rlineto
+34407 38411 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+34407 38411 moveto
+954 -243 rlineto
+-561 -66 rlineto
+66 -561 rlineto
+-458 871 rlineto
+34407 38411 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+40751 32388 moveto
+P$40
+41009 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+41568 31781 moveto
+P$3i
+41625 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42145 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+42890 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+43325 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44092 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+44557 32752 moveto
+P$3b
+44575 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+45379 32030 moveto
+P$3d
+45378 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+46309 32405 moveto
+P$42
+46051 32405 moveto
+P$42
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+17715 45276 moveto
+19122 45934 20631 46541 22100 46950 curveto
+49523 54587 138884 58637 163643 59632 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+164243 59656 moveto
+-883 -435 rlineto
+383 415 rlineto
+-415 383 rlineto
+915 -363 rlineto
+164243 59656 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+164243 59656 moveto
+-883 -435 rlineto
+383 415 rlineto
+-415 383 rlineto
+915 -363 rlineto
+164243 59656 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+49851 51088 moveto
+P$40
+50109 51088 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+50668 50481 moveto
+P$3i
+50725 50742 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+51245 50730 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+51990 51452 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+52425 51439 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+53192 50742 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+53657 51452 moveto
+P$3b
+53675 51358 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+54479 50730 moveto
+P$3d
+54478 50824 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+55409 51105 moveto
+P$42
+55151 51105 moveto
+P$43
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+56307 50511 moveto
+P$3g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+56943 51439 moveto
+P$44
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+57775 50731 moveto
+P$3l
+57807 51103 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+58490 51452 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+59043 51358 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+59892 50742 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+60435 50730 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+60875 50731 moveto
+P$3l
+60907 51103 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+61543 51358 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+61868 50481 moveto
+P$3i
+61925 50742 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+62715 51089 moveto
+P$3v
+62189 51089 moveto
+P$3w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+63245 50730 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+64345 50730 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65079 50730 moveto
+P$3d
+65078 50824 moveto
+P$45
+65254 50456 moveto
+P$38
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+65790 51452 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+66379 50730 moveto
+P$3d
+66378 50824 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67264 51247 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+67864 51247 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+68068 50481 moveto
+P$3i
+68125 50742 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+68543 51358 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+69079 50730 moveto
+P$3d
+69078 50824 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+70090 51452 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+71015 51089 moveto
+P$3v
+70489 51089 moveto
+P$3w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+71545 50730 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+72243 51358 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+72835 50730 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+73275 50731 moveto
+P$3l
+73307 51103 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+73943 51358 moveto
+P$46
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+36658 23359 moveto
+30700 24252 22142 26351 16400 31250 curveto
+14841 32579 13949 33952 13154 35770 curveto
+stroke
+[] 0 setdash
+0.09 0.09 0.09 setrgbcolor
+newpath
+12913 36320 moveto
+727 -664 rlineto
+-526 206 rlineto
+-206 -526 rlineto
+5 984 rlineto
+12913 36320 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+12913 36320 moveto
+727 -664 rlineto
+-526 206 rlineto
+-206 -526 rlineto
+5 984 rlineto
+12913 36320 lineto
+closepath stroke
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+16551 32388 moveto
+P$40
+16809 32388 moveto
+P$41
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+17368 31781 moveto
+P$3i
+17425 32042 moveto
+P$3j
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+17945 32030 moveto
+P$3n
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+18690 32752 moveto
+P$3s
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+19125 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+19892 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+20357 32752 moveto
+P$3b
+20375 32658 moveto
+P$3c
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+21179 32030 moveto
+P$3d
+21178 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+22109 32405 moveto
+P$42
+21851 32405 moveto
+P$43
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23007 31811 moveto
+P$3g
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+23782 31811 moveto
+P$47
+23775 31913 moveto
+P$48
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+24575 32031 moveto
+P$3l
+24607 32403 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+25342 32030 moveto
+P$3x
+25321 32125 moveto
+P$3y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+26142 32030 moveto
+P$3x
+26121 32125 moveto
+P$3y
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27215 32389 moveto
+P$3v
+26689 32389 moveto
+P$3w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+27735 32030 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28143 32658 moveto
+P$39
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+28864 32547 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+29425 31992 moveto
+P$49
+29621 32125 moveto
+P$4a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+30375 32031 moveto
+P$3l
+30407 32403 moveto
+P$3m
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31264 32547 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+31679 32030 moveto
+P$3d
+31678 32124 moveto
+P$45
+31854 31756 moveto
+P$38
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+32564 32547 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+33464 32547 moveto
+P$3k
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+34192 32042 moveto
+P$3a
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+34735 32030 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+35325 32739 moveto
+P$3f
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+36115 32389 moveto
+P$3v
+35589 32389 moveto
+P$3w
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+36201 32042 moveto
+P$4b
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+37279 32030 moveto
+P$3d
+37278 32124 moveto
+P$3e
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+38035 32030 moveto
+P$3r
+fill
+0 setlinewidth
+[] 0 setdash
+0 0 0 setrgbcolor
+newpath
+38664 32547 moveto
+P$4c
+fill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+169804 8484 moveto
+171596 11157 173656 14231 175580 17100 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+175915 17599 moveto
+-169 -970 rlineto
+-109 555 rlineto
+-555 -109 rlineto
+833 524 rlineto
+175915 17599 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+175915 17599 moveto
+-169 -970 rlineto
+-109 555 rlineto
+-555 -109 rlineto
+833 524 rlineto
+175915 17599 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+166050 8484 moveto
+165191 11384 164190 14765 163310 17735 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+163140 18311 moveto
+639 -749 rlineto
+-497 269 rlineto
+-269 -497 rlineto
+127 976 rlineto
+163140 18311 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+163140 18311 moveto
+639 -749 rlineto
+-497 269 rlineto
+-269 -497 rlineto
+127 976 rlineto
+163140 18311 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+163167 5733 moveto
+152296 8788 122918 17043 110063 20655 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+109485 20817 moveto
+974 141 rlineto
+-493 -276 rlineto
+276 -493 rlineto
+-758 628 rlineto
+109485 20817 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+109485 20817 moveto
+974 141 rlineto
+-493 -276 rlineto
+276 -493 rlineto
+-758 628 rlineto
+109485 20817 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+171220 5573 moveto
+186899 9550 242250 25383 225200 46950 curveto
+219234 54497 190573 58049 177513 59305 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+176916 59363 moveto
+934 312 rlineto
+-436 -359 rlineto
+359 -436 rlineto
+-857 484 rlineto
+176916 59363 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+176916 59363 moveto
+934 312 rlineto
+-436 -359 rlineto
+359 -436 rlineto
+-857 484 rlineto
+176916 59363 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+67560 6004 moveto
+74195 9050 89426 16040 97694 19835 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+98240 20086 moveto
+-651 -738 rlineto
+196 530 rlineto
+-530 196 rlineto
+984 11 rlineto
+98240 20086 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+98240 20086 moveto
+-651 -738 rlineto
+196 530 rlineto
+-530 196 rlineto
+984 11 rlineto
+98240 20086 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+61428 4919 moveto
+55849 5600 43808 7548 34900 12350 curveto
+23847 18309 20397 20504 13900 31250 curveto
+12988 32759 12528 33995 12142 35678 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+12008 36263 moveto
+591 -787 rlineto
+-479 300 rlineto
+-300 -479 rlineto
+188 966 rlineto
+12008 36263 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+12008 36263 moveto
+591 -787 rlineto
+-479 300 rlineto
+-300 -479 rlineto
+188 966 rlineto
+12008 36263 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+230394 8479 moveto
+230409 9576 230194 10700 229500 11550 curveto
+224090 18165 199288 20959 186786 21974 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+186188 22023 moveto
+929 325 rlineto
+-431 -366 rlineto
+366 -431 rlineto
+-864 471 rlineto
+186188 22023 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+186188 22023 moveto
+929 325 rlineto
+-431 -366 rlineto
+366 -431 rlineto
+-864 471 rlineto
+186188 22023 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+228165 8451 moveto
+227513 9659 226611 10854 225400 11550 curveto
+222754 13067 173258 11047 170500 12350 curveto
+167785 13632 165940 15729 164456 17975 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+164126 18476 moveto
+829 -530 rlineto
+-554 113 rlineto
+-113 -554 rlineto
+-162 971 rlineto
+164126 18476 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+164126 18476 moveto
+829 -530 rlineto
+-554 113 rlineto
+-113 -554 rlineto
+-162 971 rlineto
+164126 18476 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+224494 4942 moveto
+212205 5808 180021 8299 153400 12350 curveto
+137493 14771 119567 18744 110195 20917 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+109610 21052 moveto
+967 186 rlineto
+-480 -299 rlineto
+299 -480 rlineto
+-786 592 rlineto
+109610 21052 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+109610 21052 moveto
+967 186 rlineto
+-480 -299 rlineto
+299 -480 rlineto
+-786 592 rlineto
+109610 21052 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+231576 8485 moveto
+231910 9462 232139 10525 232100 11550 curveto
+231500 27317 237473 33392 229400 46950 curveto
+224038 55953 191606 58762 177536 59572 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+176937 59606 moveto
+921 347 rlineto
+-422 -376 rlineto
+376 -422 rlineto
+-875 451 rlineto
+176937 59606 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+176937 59606 moveto
+921 347 rlineto
+-422 -376 rlineto
+376 -422 rlineto
+-875 451 rlineto
+176937 59606 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+5451 8470 moveto
+5859 13994 6818 24437 8700 33150 curveto
+8923 34183 9046 34697 9357 35734 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+9530 36309 moveto
+124 -976 rlineto
+-268 498 rlineto
+-498 -268 rlineto
+641 747 rlineto
+9530 36309 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+9530 36309 moveto
+124 -976 rlineto
+-268 498 rlineto
+-498 -268 rlineto
+641 747 rlineto
+9530 36309 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+8872 6315 moveto
+15510 9417 29012 15728 37026 19474 curveto
+stroke
+0.09 0.09 0.09 setrgbcolor
+newpath
+37570 19728 moveto
+-645 -743 rlineto
+192 531 rlineto
+-531 192 rlineto
+984 18 rlineto
+37570 19728 lineto
+closepath eofill
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+newpath
+37570 19728 moveto
+-645 -743 rlineto
+192 531 rlineto
+-531 192 rlineto
+984 18 rlineto
+37570 19728 lineto
+closepath stroke
+100 setlinewidth
+0.09 0.09 0.09 setrgbcolor
+[700 700] 0 setdash
+newpath
+32868 37618 moveto
+34603 35584 37008 33302 39750 32200 curveto
+54832 26137 170164 28755 186050 32200 curveto
+192294 33554 198918 36974 202906 39281 curveto
+stroke
+[] 0 setdash
+grestore
+showpage
+%plantuml done
+%%EOF

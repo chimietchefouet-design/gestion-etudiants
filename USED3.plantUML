@@ -1,0 +1,120 @@
+@startuml
+
+' ====================== STYLE & COULEURS (comme ton diagramme) ======================
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+
+' Couleurs des cas d'usage (exactement comme dans ton image)
+skinparam usecase {
+    BackgroundColor<<proprietaire>> #FFEBEE
+    BorderColor<<proprietaire>> #b61a1aff
+    BackgroundColor<<locataire>> #E3F2FD
+    BorderColor<<locataire>> #1565C0
+    BackgroundColor<<admin>> #E8F5E9
+    BorderColor<<admin>> #2E7D32
+    BackgroundColor<<comptable>> #FFF3E0
+    BorderColor<<comptable>> #EF6C00
+    BackgroundColor<<general>> #FFF9C4
+    BorderColor<<general>> #F57F17
+}
+
+skinparam actor {
+    BackgroundColor #FFF3E0
+    BorderColor #E65100
+}
+
+skinparam rectangle {
+    BackgroundColor #FFFDE7
+    BorderColor #FFB300
+}
+
+' ====================== ACTEURS ======================
+actor "Propriétaire" as proprio
+actor "Locataire" as locataire
+actor "Administrateur" as admin
+actor "Comptable" as comptable
+
+' ====================== SYSTÈME ======================
+rectangle "Système de Gestion Immobilière" {
+
+    ' --- GESTION DES BIENS ---
+    usecase "Gérer le\nportefeuille\nde biens" as UC1 <<proprietaire>>
+    usecase "Suivre les\npropriétés" as UC2 <<proprietaire>>
+    usecase "Ajouter un bien" as UC2_1 <<proprietaire>>
+    usecase "Modifier un bien" as UC2_2 <<proprietaire>>
+    usecase "Supprimer un bien" as UC2_3 <<proprietaire>>
+
+    ' --- GESTION LOCATAIRES ---
+    usecase "consulter le\ncontrat" as UC3 <<locataire>>
+    usecase "Payer\nle loyer" as UC3_1 <<locataire>>
+    usecase "signaler une\nles probleme\nde la maison" as UC3_2 <<locataire>>
+    usecase "Résilier un bail" as UC3_3 <<locataire>>
+
+    ' --- CONTRATS ---
+    usecase "Traiter les\ncontrats de\nlocation" as UC4 <<admin>>
+    usecase "Créer un contrat" as UC4_1 <<admin>>
+    usecase "Renouveler\nun contrat" as UC4_2 <<admin>>
+    usecase "Archiver\ncontrat expiré" as UC4_3 <<admin>>
+
+    ' --- FACTURATION ---
+    usecase "Facturer\nautomatiquement\nles loyers" as UC5 <<comptable>>
+    usecase "Émettre\nquittance" as UC5_1 <<comptable>>
+    usecase "Gérer les\nimpayés" as UC5_2 <<comptable>>
+    usecase "Appliquer\npénalités" as UC5_3 <<comptable>>
+
+    ' --- RAPPORTS ---
+    usecase "Générer des\nrapports\nfinanciers" as UC7 <<comptable>>
+    usecase "Bilan mensuel" as UC7_1 <<comptable>>
+    usecase "Exporter\nPDF/Excel" as UC7_2 <<comptable>>
+    usecase "Analyser\nrentabilité" as UC7_3 <<comptable>>
+
+    ' --- RELATIONS INCLUDE ---
+    UC2 ..> UC2_1 : <<include>>
+    UC2 ..> UC2_2 : <<include>>
+    UC2 ..> UC2_3 : <<include>>
+
+    UC3 ..> UC3_1 : <<include>>
+    UC3 ..> UC3_2 : <<include>>
+    UC3 ..> UC3_3 : <<include>>
+
+    UC4 ..> UC4_1 : <<include>>
+    UC4 ..> UC4_2 : <<include>>
+    UC4 ..> UC4_3 : <<include>>
+
+    UC5 ..> UC5_1 : <<include>>
+    UC5 ..> UC5_2 : <<include>>
+    UC5_2 ..> UC5_3 : <<extend>>
+
+    UC7 ..> UC7_1 : <<include>>
+    UC7 ..> UC7_2 : <<include>>
+    UC7 ..> UC7_3 : <<include>>
+
+    ' --- RELATIONS ENTRE FONCTIONS ---
+    UC5 ..> UC4 : <<include>>  ' Facturation nécessite contrat
+    UC7 ..> UC5 : <<include>>  ' Rapports basés sur loyers
+}
+
+' ====================== RELATIONS ACTEURS ======================
+proprio --> UC1
+proprio --> UC2
+proprio --> UC3
+proprio --> UC4
+
+locataire --> UC3
+locataire --> UC5
+
+admin --> UC1
+admin --> UC2
+admin --> UC3
+admin --> UC4
+
+comptable --> UC5
+comptable --> UC7
+
+' ====================== NOTE TAF ======================
+note right of UC7_3
+  <b>TAF :</b>
+  Étude de l'existant, Cahier des charges et Conception
+end note
+
+@enduml
